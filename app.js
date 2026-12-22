@@ -49,11 +49,16 @@ function ga(co = 72) {
 const coGiong = 'speechSynthesis' in window;
 const timGiong = ma => coGiong ? speechSynthesis.getVoices().find(v => v.lang.toLowerCase().startsWith(ma)) : null;
 if (coGiong) speechSynthesis.getVoices();
-/* Mỗi câu có một file thu sẵn tieng/<mã>.mp3. Chưa có file thì mới nhờ giọng đọc của máy. */
+/* Mỗi câu dẫn, mỗi từ có một file thu sẵn tieng/<mã>.mp3. Chưa có file thì mới nhờ giọng đọc của máy.
+   Câu "lời dẫn: a, b, c" phát ghép từng mảnh, nên bài mới dùng từ có trong thư viện là có giọng ngay. */
 function maTieng(ma, chu) {
   let h = 0x811c9dc5;
-  for (const b of new TextEncoder().encode(ma + '|' + chu.normalize('NFC'))) h = Math.imul(h ^ b, 0x01000193) >>> 0;
+  for (const b of new TextEncoder().encode(ma + '|' + chu.normalize('NFC').toLowerCase().trim().replace(/[.!?]+$/, ''))) h = Math.imul(h ^ b, 0x01000193) >>> 0;
   return h.toString(16).padStart(8, '0');
+}
+function phanCau(cau) { // → [[chữ, là nội dung chính]]
+  const i = cau.indexOf(': ');
+  return i < 0 ? [[cau, false]] : [[cau.slice(0, i), false], ...cau.slice(i + 2).split(/[,.] +/).map(t => t.trim()).filter(Boolean).map(t => [t, true])];
 }
 const khoTieng = new Map();
 const coThu = fetch('tieng/ds.json').then(r => r.ok ? r.json() : []).then(d => new Set(d)).catch(() => new Set());
@@ -72,7 +77,7 @@ async function doc(ma, chu, luot) {
     try {
       loa.src = f;
       await loa.play();
-      await ketThucCua(r => { loa.onended = loa.onerror = r; }, 15000);
+      await ketThucCua(r => { loa.onended = loa.onerror = r; }, 30000);
       return;
     } catch { if (luot !== luotNoi) return; }
   }
@@ -87,7 +92,13 @@ async function noi(cau, en) { // en: từ tiếng Anh đọc sau câu tiếng Vi
   imLang();
   const luot = luotNoi, tieng = maNoi;
   await cho(60);
-  for (const [ma, chu] of [[tieng, cau], ['en', en]]) if (chu && luot === luotNoi) await doc(ma, chu, luot);
+  const ds = phanCau(cau).map(([chu, chinh]) => [tieng, chu, chinh]);
+  if (en) ds.push(['en', en, true]);
+  for (const [i, [ma, chu, chinh]] of ds.entries()) {
+    if (i) await cho(chinh && ds[i - 1][2] ? 600 : 450); // nghỉ giữa các tiếng để bé kịp nghe
+    if (luot !== luotNoi) return;
+    await doc(ma, chu, luot);
+  }
 }
 let amThanh, dangPhat = [];
 function not(tan, luc, dai, to = 0.12, kieu = 'triangle') {
@@ -243,7 +254,7 @@ async function moBai(ngay, ve = trangDau) {
   try { b = await taiJson(duongBai(ngay)); } catch { return baoLoi(); }
   if (p !== phien) return;
   if (dangChao) { await dangChao; if (p !== phien) return; }
-  for (const c of b.bai) { taiTieng(maNoi, c.doc || c.loi); if (c.en) taiTieng('en', c.en); }
+  for (const c of b.bai) { phanCau(c.doc || c.loi).forEach(([chu]) => taiTieng(maNoi, chu)); if (c.en) taiTieng('en', c.en); }
   (maNoi === 'en' ? KHEN_EN : [...KHEN, ...KHEN_DOC]).concat(cauNoi('thu')).forEach(k => taiTieng(maNoi, k));
   const kho = []; diemDoc = []; saoBai = 0;
   for (let i = 0; i < b.bai.length; i++) {
