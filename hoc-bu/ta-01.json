@@ -7,37 +7,28 @@
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Đây là chữ B. Con nghe và nói theo nhé",
-   "doc": "Con nghe và nói theo nhé",
+   "loi": "This is the letter B. Listen and say.",
    "hinh": "🐝",
    "chu": "B b",
-   "en": "B. bee",
-   "noi": "bee"
-  },
-  {
-   "kieu": "to",
-   "loi": "Con tô chữ B nhé",
-   "doc": "Con tô chữ này nhé",
-   "chu": "B",
-   "en": "B"
+   "en": "bee"
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "🍌",
    "chu": "banana",
    "en": "banana"
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "🐻",
    "chu": "bear",
    "en": "bear"
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "bee",
    "the": [
     {
@@ -54,7 +45,7 @@
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "banana",
    "the": [
     {
@@ -71,7 +62,7 @@
   },
   {
    "kieu": "chon",
-   "loi": "Từ này bắt đầu bằng chữ nào?",
+   "loi": "Listen. Which letter does it start with?",
    "hinh": "🐝",
    "en": "bee",
    "the": [
@@ -83,7 +74,7 @@
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "bear",
    "the": [
     {
@@ -97,13 +88,6 @@
     }
    ],
    "dung": 0
-  },
-  {
-   "kieu": "to",
-   "loi": "Con tô chữ b nhé",
-   "doc": "Con tô chữ này nhé",
-   "chu": "b",
-   "en": "B"
   }
  ]
 }

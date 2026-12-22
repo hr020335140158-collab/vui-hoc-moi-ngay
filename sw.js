@@ -1,5 +1,5 @@
 // Có mạng: luôn lấy bản mới. Mất mạng: dùng bản đã lưu lần trước.
-const KHO = 'vui-hoc-v3';
+const KHO = 'vui-hoc-v4';
 const CO_BAN = ['./', 'style.css', 'nghe.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'bai/index.json', 'hoc-bu/index.json', 'tieng/ds.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(KHO).then(c => c.addAll(CO_BAN)).then(() => self.skipWaiting()));

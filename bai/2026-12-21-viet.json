@@ -6,8 +6,8 @@
   "tomTat": "Tiếng Việt: luyện đọc vần ai. Cô nhờ quay video con đọc và gửi lên Padlet của lớp.",
   "bai": [
     {"kieu": "doctheo", "loi": "Đây là cái tai. Con đọc theo nhé: ai, tai", "hinh": "👂", "chu": "ai · tai"},
-    {"kieu": "to", "loi": "Con tô vần ai nhé", "chu": "ai"},
     {"kieu": "chon", "loi": "Đây là con nai. Con chọn vần còn thiếu", "hinh": "🦌", "chu": "n…", "the": ["ai", "ia", "ua"], "dung": 0},
+    {"kieu": "chon", "loi": "Con nghe rồi chọn đúng chữ nhé", "doc": "Con nghe rồi chọn đúng chữ nhé: tai. Cái tai", "the": ["tai", "nai", "hai"], "dung": 0},
     {"kieu": "ghep", "loi": "Con ghép hình với chữ đúng nhé", "cap": [["👂", "tai"], ["🦌", "nai"], [{"hinh": "2️⃣"}, "hai"]]},
     {"kieu": "doctheo", "loi": "Con đọc theo nhé: Nai có hai tai", "hinh": "🦌", "chu": "Nai có hai tai"}
   ]

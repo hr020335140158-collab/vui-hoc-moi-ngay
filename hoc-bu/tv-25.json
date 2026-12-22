@@ -14,12 +14,6 @@
    "chu": "ua · ưa"
   },
   {
-   "kieu": "to",
-   "loi": "Con tô vần ua nhé",
-   "doc": "Con tô vần ua nhé",
-   "chu": "ua"
-  },
-  {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
    "doc": "Con nghe rồi chọn đúng chữ nhé: ưa. ưa",
@@ -29,12 +23,6 @@
     "ia"
    ],
    "dung": 1
-  },
-  {
-   "kieu": "to",
-   "loi": "Con tô vần ưa nhé",
-   "doc": "Con tô vần ưa nhé",
-   "chu": "ưa"
   },
   {
    "kieu": "doctheo",

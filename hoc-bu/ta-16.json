@@ -7,21 +7,21 @@
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "👃",
    "chu": "nose",
    "en": "nose"
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "🌸",
    "chu": "flower",
    "en": "flower"
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "nose",
    "the": [
     {
@@ -38,14 +38,14 @@
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "🍕",
    "chu": "pizza",
    "en": "pizza"
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "flower",
    "the": [
     {
@@ -62,14 +62,14 @@
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "🧼",
    "chu": "soap",
    "en": "soap"
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "pizza",
    "the": [
     {
@@ -86,7 +86,7 @@
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "soap",
    "the": [
     {
@@ -103,7 +103,7 @@
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo cả câu nhé",
+   "loi": "Listen and say the sentence.",
    "hinh": "🌸",
    "chu": "I smell a flower.",
    "en": "I smell a flower."

@@ -7,37 +7,28 @@
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Đây là chữ N. Con nghe và nói theo nhé",
-   "doc": "Con nghe và nói theo nhé",
+   "loi": "This is the letter N. Listen and say.",
    "hinh": "👃",
    "chu": "N n",
-   "en": "N. nose",
-   "noi": "nose"
-  },
-  {
-   "kieu": "to",
-   "loi": "Con tô chữ N nhé",
-   "doc": "Con tô chữ này nhé",
-   "chu": "N",
-   "en": "N"
+   "en": "nose"
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "🥜",
    "chu": "nut",
    "en": "nut"
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "9️⃣",
    "chu": "nine",
    "en": "nine"
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "nose",
    "the": [
     {
@@ -54,7 +45,7 @@
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "nut",
    "the": [
     {
@@ -71,7 +62,7 @@
   },
   {
    "kieu": "chon",
-   "loi": "Từ này bắt đầu bằng chữ nào?",
+   "loi": "Listen. Which letter does it start with?",
    "hinh": "👃",
    "en": "nose",
    "the": [
@@ -83,7 +74,7 @@
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "nine",
    "the": [
     {
@@ -97,13 +88,6 @@
     }
    ],
    "dung": 0
-  },
-  {
-   "kieu": "to",
-   "loi": "Con tô chữ n nhé",
-   "doc": "Con tô chữ này nhé",
-   "chu": "n",
-   "en": "N"
   }
  ]
 }

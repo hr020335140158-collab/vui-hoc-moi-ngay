@@ -14,12 +14,6 @@
    "chu": "k · y"
   },
   {
-   "kieu": "to",
-   "loi": "Con tô chữ k nhé",
-   "doc": "Con tô chữ ca nhé",
-   "chu": "k"
-  },
-  {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
    "doc": "Con nghe rồi chọn đúng chữ nhé: y. y",
@@ -29,12 +23,6 @@
     "h"
    ],
    "dung": 1
-  },
-  {
-   "kieu": "to",
-   "loi": "Con tô chữ y nhé",
-   "doc": "Con tô chữ y nhé",
-   "chu": "y"
   },
   {
    "kieu": "doctheo",

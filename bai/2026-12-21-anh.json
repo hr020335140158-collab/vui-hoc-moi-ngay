@@ -5,14 +5,13 @@
   "nguon": "zalo",
   "tomTat": "Tiếng Anh: chữ i với 4 từ igloo, insect, iguana, ink; phân biệt hard (cứng) và soft (mềm). Cô nhờ quay video con phát âm và gửi lên Padlet của lớp.",
   "bai": [
-    {"kieu": "doctheo", "loi": "Đây là chữ I. Con nghe và nói theo nhé", "doc": "Con nghe và nói theo nhé", "hinh": "🐜", "chu": "I i", "en": "I. insect", "noi": "insect"},
-    {"kieu": "to", "loi": "Con tô chữ i nhé", "doc": "Con tô chữ này nhé", "chu": "i", "en": "I"},
-    {"kieu": "doctheo", "loi": "Con nghe và nói theo nhé", "hinh": "🧊", "chu": "igloo", "en": "igloo"},
-    {"kieu": "doctheo", "loi": "Con nghe và nói theo nhé", "hinh": "🦎", "chu": "iguana", "en": "iguana"},
-    {"kieu": "chon", "loi": "Con nghe rồi chọn hình đúng nhé", "en": "insect", "the": ["🐜", "🦎", "🖋️"], "dung": 0},
-    {"kieu": "chon", "loi": "Con nghe rồi chọn hình đúng nhé", "en": "iguana", "the": ["🖋️", "🐜", "🦎"], "dung": 2},
-    {"kieu": "chon", "loi": "Con nghe rồi chọn hình đúng nhé", "en": "ink", "the": ["🧊", "🖋️", "🐜"], "dung": 1},
-    {"kieu": "doctheo", "loi": "Con nghe và nói theo nhé", "hinh": "🪨", "chu": "hard", "en": "hard"},
-    {"kieu": "chon", "loi": "Cái nào mềm? Con nghe từ tiếng Anh nhé", "en": "soft", "the": [{"hinh": "🪨", "chu": "hard"}, {"hinh": "☁️", "chu": "soft"}], "dung": 1}
+    {"kieu": "doctheo", "loi": "This is the letter I. Listen and say.", "hinh": "🐜", "chu": "I i", "en": "insect"},
+    {"kieu": "doctheo", "loi": "Listen and say.", "hinh": "🧊", "chu": "igloo", "en": "igloo"},
+    {"kieu": "doctheo", "loi": "Listen and say.", "hinh": "🦎", "chu": "iguana", "en": "iguana"},
+    {"kieu": "chon", "loi": "Listen and choose the picture.", "en": "insect", "the": ["🐜", "🦎", "🖋️"], "dung": 0},
+    {"kieu": "chon", "loi": "Listen and choose the picture.", "en": "iguana", "the": ["🖋️", "🐜", "🦎"], "dung": 2},
+    {"kieu": "chon", "loi": "Listen and choose the picture.", "en": "ink", "the": ["🧊", "🖋️", "🐜"], "dung": 1},
+    {"kieu": "doctheo", "loi": "Listen and say.", "hinh": "🪨", "chu": "hard", "en": "hard"},
+    {"kieu": "chon", "loi": "Listen. Which one is this?", "en": "soft", "the": [{"hinh": "🪨", "chu": "hard"}, {"hinh": "☁️", "chu": "soft"}], "dung": 1}
   ]
 }

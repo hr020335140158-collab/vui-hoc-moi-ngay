@@ -7,21 +7,21 @@
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "☀️",
    "chu": "sunny",
    "en": "sunny"
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "🌧️",
    "chu": "raining",
    "en": "raining"
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "sunny",
    "the": [
     {
@@ -38,14 +38,14 @@
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "❄️",
    "chu": "snowing",
    "en": "snowing"
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "raining",
    "the": [
     {
@@ -62,14 +62,14 @@
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo nhé",
+   "loi": "Listen and say.",
    "hinh": "☁️",
    "chu": "cloudy",
    "en": "cloudy"
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "snowing",
    "the": [
     {
@@ -86,7 +86,7 @@
   },
   {
    "kieu": "chon",
-   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "loi": "Listen and choose the picture.",
    "en": "cloudy",
    "the": [
     {
@@ -103,7 +103,7 @@
   },
   {
    "kieu": "doctheo",
-   "loi": "Con nghe và nói theo cả câu nhé",
+   "loi": "Listen and say the sentence.",
    "hinh": "☀️",
    "chu": "It is sunny.",
    "en": "It is sunny."
