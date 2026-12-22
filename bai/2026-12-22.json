@@ -11,9 +11,8 @@
     { "kieu": "chon", "loi": "Đây là cái môi. Con chọn vần còn thiếu", "hinh": "👄", "chu": "m…", "the": ["oi", "ôi", "ơi"], "dung": 1 },
     { "kieu": "to", "loi": "Con tô vần ơi nhé", "chu": "ơi" },
     { "kieu": "chon", "loi": "Đây là con dơi. Con chọn vần còn thiếu", "hinh": "🦇", "chu": "d…", "the": ["oi", "ôi", "ơi"], "dung": 2 },
-    { "kieu": "ghep", "loi": "Con ghép hình với chữ đúng nhé", "cap": [["🐘", "voi"], ["🦇", "dơi"], ["🧹", "chổi"], ["🏊", "bơi"]] },
-    { "kieu": "chon", "loi": "Con nghe rồi chọn đúng chữ nhé", "doc": "Con nghe rồi chọn đúng chữ nhé: đồi. Quả đồi.", "the": ["đói", "đồi", "đợi"], "dung": 1 },
-    { "kieu": "xep", "loi": "Con xếp thành câu nhé: Bé chơi ở đồi", "thuTu": ["Bé", "chơi", "ở", "đồi"] },
-    { "kieu": "doctheo", "loi": "Con tự đọc to câu này nhé", "hinh": "🐘", "chu": "Voi đi bơi, dơi đi chơi." }
+    { "kieu": "ghep", "loi": "Con ghép hình với chữ đúng nhé", "cap": [["🐘", "voi"], ["🦇", "dơi"], ["🧹", "chổi"]] },
+    { "kieu": "doctheo", "loi": "Con đọc theo nhé: Voi đi bơi", "hinh": "🐘", "chu": "Voi đi bơi" },
+    { "kieu": "xep", "loi": "Con xếp thành câu nhé: Voi đi bơi", "thuTu": ["Voi", "đi", "bơi"] }
   ]
 }
