@@ -1,0 +1,109 @@
+{
+ "ngay": "ta-11",
+ "nguon": "padlet",
+ "tieuDe": "Chữ V",
+ "hinh": "🚐",
+ "tomTat": "Tiếng Anh: van, love, river. Từ lấy theo tài liệu cô đăng.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Đây là chữ V. Con nghe và nói theo nhé",
+   "doc": "Con nghe và nói theo nhé",
+   "hinh": "🚐",
+   "chu": "V v",
+   "en": "V. van",
+   "noi": "van"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ V nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "V",
+   "en": "V"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "❤️",
+   "chu": "love",
+   "en": "love"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🏞️",
+   "chu": "river",
+   "en": "river"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "van",
+   "the": [
+    {
+     "hinh": "🚐"
+    },
+    {
+     "hinh": "❤️"
+    },
+    {
+     "hinh": "🏞️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "love",
+   "the": [
+    {
+     "hinh": "❤️"
+    },
+    {
+     "hinh": "🚐"
+    },
+    {
+     "hinh": "🏞️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Từ này bắt đầu bằng chữ nào?",
+   "hinh": "🚐",
+   "en": "van",
+   "the": [
+    "v",
+    "b",
+    "s"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "river",
+   "the": [
+    {
+     "hinh": "🏞️"
+    },
+    {
+     "hinh": "🚐"
+    },
+    {
+     "hinh": "❤️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ v nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "v",
+   "en": "V"
+  }
+ ]
+}

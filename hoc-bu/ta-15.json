@@ -1,0 +1,109 @@
+{
+ "ngay": "ta-15",
+ "nguon": "padlet",
+ "tieuDe": "Chữ E",
+ "hinh": "🥚",
+ "tomTat": "Tiếng Anh: egg, ten, bed. Từ lấy theo tài liệu cô đăng.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Đây là chữ E. Con nghe và nói theo nhé",
+   "doc": "Con nghe và nói theo nhé",
+   "hinh": "🥚",
+   "chu": "E e",
+   "en": "E. egg",
+   "noi": "egg"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ E nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "E",
+   "en": "E"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🔟",
+   "chu": "ten",
+   "en": "ten"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🛏️",
+   "chu": "bed",
+   "en": "bed"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "egg",
+   "the": [
+    {
+     "hinh": "🥚"
+    },
+    {
+     "hinh": "🔟"
+    },
+    {
+     "hinh": "🛏️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "ten",
+   "the": [
+    {
+     "hinh": "🔟"
+    },
+    {
+     "hinh": "🥚"
+    },
+    {
+     "hinh": "🛏️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Từ này bắt đầu bằng chữ nào?",
+   "hinh": "🥚",
+   "en": "egg",
+   "the": [
+    "e",
+    "s",
+    "l"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "bed",
+   "the": [
+    {
+     "hinh": "🛏️"
+    },
+    {
+     "hinh": "🥚"
+    },
+    {
+     "hinh": "🔟"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ e nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "e",
+   "en": "E"
+  }
+ ]
+}

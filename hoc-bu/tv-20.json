@@ -1,0 +1,83 @@
+{
+ "ngay": "tv-20",
+ "nguon": "padlet",
+ "tieuDe": "Chữ nh",
+ "hinh": "🍇",
+ "tomTat": "Tiếng Việt: chữ nh. Đọc âm, đọc tiếng có dấu, ghép hình với từ nhà, nho.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: nh, nhà",
+   "noi": "nhà",
+   "doc": "Con đọc theo nhé: nhờ. nhà",
+   "hinh": "🏠",
+   "chu": "nh"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ nh nhé",
+   "doc": "Con tô chữ nhờ nhé",
+   "chu": "nh"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: nhờ. nhờ",
+   "the": [
+    "nh",
+    "n",
+    "h"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: nhà, nhá, nhạ",
+   "chu": "nhà · nhá · nhạ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: nhá. nhá",
+   "the": [
+    "nhà",
+    "nhá",
+    "nhạ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm nhờ?",
+   "the": [
+    {
+     "hinh": "🍇",
+     "chu": "nho"
+    },
+    {
+     "hinh": "🐟",
+     "chu": "cá"
+    },
+    {
+     "hinh": "🐐",
+     "chu": "dê"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🏠",
+     "nhà"
+    ],
+    [
+     "🍇",
+     "nho"
+    ]
+   ]
+  }
+ ]
+}

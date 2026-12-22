@@ -1,0 +1,109 @@
+{
+ "ngay": "ta-08",
+ "nguon": "padlet",
+ "tieuDe": "Chữ N",
+ "hinh": "👃",
+ "tomTat": "Tiếng Anh: nose, nut, nine, nest. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Đây là chữ N. Con nghe và nói theo nhé",
+   "doc": "Con nghe và nói theo nhé",
+   "hinh": "👃",
+   "chu": "N n",
+   "en": "N. nose",
+   "noi": "nose"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ N nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "N",
+   "en": "N"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🥜",
+   "chu": "nut",
+   "en": "nut"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "9️⃣",
+   "chu": "nine",
+   "en": "nine"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "nose",
+   "the": [
+    {
+     "hinh": "👃"
+    },
+    {
+     "hinh": "🥜"
+    },
+    {
+     "hinh": "9️⃣"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "nut",
+   "the": [
+    {
+     "hinh": "🥜"
+    },
+    {
+     "hinh": "👃"
+    },
+    {
+     "hinh": "9️⃣"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Từ này bắt đầu bằng chữ nào?",
+   "hinh": "👃",
+   "en": "nose",
+   "the": [
+    "n",
+    "s",
+    "b"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "nine",
+   "the": [
+    {
+     "hinh": "9️⃣"
+    },
+    {
+     "hinh": "👃"
+    },
+    {
+     "hinh": "🥜"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ n nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "n",
+   "en": "N"
+  }
+ ]
+}

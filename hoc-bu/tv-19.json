@@ -1,0 +1,87 @@
+{
+ "ngay": "tv-19",
+ "nguon": "padlet",
+ "tieuDe": "Chữ th",
+ "hinh": "🐇",
+ "tomTat": "Tiếng Việt: chữ th. Đọc âm, đọc tiếng có dấu, ghép hình với từ thỏ, thư, thìa.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: th, thỏ",
+   "noi": "thỏ",
+   "doc": "Con đọc theo nhé: thờ. thỏ",
+   "hinh": "🐇",
+   "chu": "th"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ th nhé",
+   "doc": "Con tô chữ thờ nhé",
+   "chu": "th"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: thờ. thờ",
+   "the": [
+    "th",
+    "t",
+    "h"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: thò, thó, thọ",
+   "chu": "thò · thó · thọ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: thó. thó",
+   "the": [
+    "thò",
+    "thó",
+    "thọ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm thờ?",
+   "the": [
+    {
+     "hinh": "🐇",
+     "chu": "thỏ"
+    },
+    {
+     "hinh": "🐄",
+     "chu": "bò"
+    },
+    {
+     "hinh": "🐟",
+     "chu": "cá"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🐇",
+     "thỏ"
+    ],
+    [
+     "✉️",
+     "thư"
+    ],
+    [
+     "🥄",
+     "thìa"
+    ]
+   ]
+  }
+ ]
+}

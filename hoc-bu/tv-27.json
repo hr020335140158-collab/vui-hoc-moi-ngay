@@ -1,0 +1,94 @@
+{
+ "ngay": "tv-27",
+ "nguon": "padlet",
+ "tieuDe": "Ôn tập số 2",
+ "hinh": "🐒",
+ "tomTat": "Tiếng Việt: ôn chữ ghép tr, g, gh, gi, ng, ngh, th, nh, ch, ph, kh và vần ia, ua, ưa.",
+ "bai": [
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: khờ. khờ",
+   "the": [
+    "kh",
+    "nh",
+    "th"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🐒",
+     "khỉ"
+    ],
+    [
+     "🏠",
+     "nhà"
+    ],
+    [
+     "🐇",
+     "thỏ"
+    ]
+   ]
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ nh nhé",
+   "doc": "Con tô chữ nhờ nhé",
+   "chu": "nh"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Đây là con chó. Con chọn chữ còn thiếu",
+   "hinh": "🐶",
+   "chu": "…ó",
+   "the": [
+    "ch",
+    "ph",
+    "ng"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Đây là con cua. Con chọn vần còn thiếu",
+   "hinh": "🦀",
+   "chu": "c…",
+   "the": [
+    "ia",
+    "ua",
+    "ưa"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "dem",
+   "loi": "Có mấy con rùa? Con chạm vào rùa để đếm nhé",
+   "hinh": "🐢",
+   "so": 8,
+   "the": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Khỉ có nho",
+   "hinh": "🐒",
+   "chu": "Khỉ có nho"
+  },
+  {
+   "kieu": "xep",
+   "loi": "Con xếp thành câu nhé: Khỉ có nho",
+   "thuTu": [
+    "Khỉ",
+    "có",
+    "nho"
+   ]
+  }
+ ]
+}

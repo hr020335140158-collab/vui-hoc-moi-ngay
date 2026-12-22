@@ -1,0 +1,112 @@
+{
+ "ngay": "ta-17",
+ "nguon": "padlet",
+ "tieuDe": "Năm giác quan",
+ "hinh": "👀",
+ "tomTat": "Tiếng Anh: see, hear, smell, taste, touch. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "👀",
+   "chu": "see",
+   "en": "see"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "👂",
+   "chu": "hear",
+   "en": "hear"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "see",
+   "the": [
+    {
+     "hinh": "👀"
+    },
+    {
+     "hinh": "👂"
+    },
+    {
+     "hinh": "👃"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "👃",
+   "chu": "smell",
+   "en": "smell"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "hear",
+   "the": [
+    {
+     "hinh": "👂"
+    },
+    {
+     "hinh": "👀"
+    },
+    {
+     "hinh": "👃"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "👅",
+   "chu": "taste",
+   "en": "taste"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "smell",
+   "the": [
+    {
+     "hinh": "👃"
+    },
+    {
+     "hinh": "👀"
+    },
+    {
+     "hinh": "👂"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "taste",
+   "the": [
+    {
+     "hinh": "👅"
+    },
+    {
+     "hinh": "👀"
+    },
+    {
+     "hinh": "👂"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo cả câu nhé",
+   "hinh": "👀",
+   "chu": "I can see.",
+   "en": "I can see."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "ngay": "tv-15",
+ "nguon": "padlet",
+ "tieuDe": "Chữ k, y",
+ "hinh": "🦎",
+ "tomTat": "Tiếng Việt: chữ k, y. Đọc âm, đọc tiếng có dấu, ghép hình với từ kì đà, kí, y tá.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: k, y, kì đà",
+   "noi": "kì đà",
+   "doc": "Con đọc theo nhé: ca, y. kì đà",
+   "hinh": "🦎",
+   "chu": "k · y"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ k nhé",
+   "doc": "Con tô chữ ca nhé",
+   "chu": "k"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: y. y",
+   "the": [
+    "k",
+    "y",
+    "h"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ y nhé",
+   "doc": "Con tô chữ y nhé",
+   "chu": "y"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: kì, kí, kị",
+   "chu": "kì · kí · kị"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: kí. kí",
+   "the": [
+    "kì",
+    "kí",
+    "kị"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm ca?",
+   "the": [
+    {
+     "hinh": "🦎",
+     "chu": "kì đà"
+    },
+    {
+     "hinh": "🐄",
+     "chu": "bò"
+    },
+    {
+     "hinh": "🏠",
+     "chu": "nhà"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🦎",
+     "kì đà"
+    ],
+    [
+     "✍️",
+     "kí"
+    ],
+    [
+     "👩‍⚕️",
+     "y tá"
+    ]
+   ]
+  }
+ ]
+}

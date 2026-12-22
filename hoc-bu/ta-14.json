@@ -1,0 +1,109 @@
+{
+ "ngay": "ta-14",
+ "nguon": "padlet",
+ "tieuDe": "Chữ A",
+ "hinh": "🍎",
+ "tomTat": "Tiếng Anh: apple, cap, pan, bag. Từ lấy theo tài liệu cô đăng.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Đây là chữ A. Con nghe và nói theo nhé",
+   "doc": "Con nghe và nói theo nhé",
+   "hinh": "🍎",
+   "chu": "A a",
+   "en": "A. apple",
+   "noi": "apple"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ A nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "A",
+   "en": "A"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🧢",
+   "chu": "cap",
+   "en": "cap"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🍳",
+   "chu": "pan",
+   "en": "pan"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "apple",
+   "the": [
+    {
+     "hinh": "🍎"
+    },
+    {
+     "hinh": "🧢"
+    },
+    {
+     "hinh": "🍳"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "cap",
+   "the": [
+    {
+     "hinh": "🧢"
+    },
+    {
+     "hinh": "🍎"
+    },
+    {
+     "hinh": "🍳"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Từ này bắt đầu bằng chữ nào?",
+   "hinh": "🍎",
+   "en": "apple",
+   "the": [
+    "a",
+    "s",
+    "g"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "pan",
+   "the": [
+    {
+     "hinh": "🍳"
+    },
+    {
+     "hinh": "🍎"
+    },
+    {
+     "hinh": "🧢"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ a nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "a",
+   "en": "A"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "ngay": "ta-06",
+ "nguon": "padlet",
+ "tieuDe": "Chữ Z",
+ "hinh": "🦓",
+ "tomTat": "Tiếng Anh: zebra, zero, zigzag. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Đây là chữ Z. Con nghe và nói theo nhé",
+   "doc": "Con nghe và nói theo nhé",
+   "hinh": "🦓",
+   "chu": "Z z",
+   "en": "Z. zebra",
+   "noi": "zebra"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ Z nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "Z",
+   "en": "Z"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "0️⃣",
+   "chu": "zero",
+   "en": "zero"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "〰️",
+   "chu": "zigzag",
+   "en": "zigzag"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "zebra",
+   "the": [
+    {
+     "hinh": "🦓"
+    },
+    {
+     "hinh": "0️⃣"
+    },
+    {
+     "hinh": "〰️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "zero",
+   "the": [
+    {
+     "hinh": "0️⃣"
+    },
+    {
+     "hinh": "🦓"
+    },
+    {
+     "hinh": "〰️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Từ này bắt đầu bằng chữ nào?",
+   "hinh": "🦓",
+   "en": "zebra",
+   "the": [
+    "z",
+    "b",
+    "o"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "zigzag",
+   "the": [
+    {
+     "hinh": "〰️"
+    },
+    {
+     "hinh": "🦓"
+    },
+    {
+     "hinh": "0️⃣"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ z nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "z",
+   "en": "Z"
+  }
+ ]
+}

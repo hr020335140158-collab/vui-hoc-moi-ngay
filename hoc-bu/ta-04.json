@@ -1,0 +1,109 @@
+{
+ "ngay": "ta-04",
+ "nguon": "padlet",
+ "tieuDe": "Chữ S",
+ "hinh": "🦭",
+ "tomTat": "Tiếng Anh: seal, sun, star, snake. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Đây là chữ S. Con nghe và nói theo nhé",
+   "doc": "Con nghe và nói theo nhé",
+   "hinh": "🦭",
+   "chu": "S s",
+   "en": "S. seal",
+   "noi": "seal"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ S nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "S",
+   "en": "S"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "☀️",
+   "chu": "sun",
+   "en": "sun"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "⭐",
+   "chu": "star",
+   "en": "star"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "seal",
+   "the": [
+    {
+     "hinh": "🦭"
+    },
+    {
+     "hinh": "☀️"
+    },
+    {
+     "hinh": "⭐"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "sun",
+   "the": [
+    {
+     "hinh": "☀️"
+    },
+    {
+     "hinh": "🦭"
+    },
+    {
+     "hinh": "⭐"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Từ này bắt đầu bằng chữ nào?",
+   "hinh": "🦭",
+   "en": "seal",
+   "the": [
+    "s",
+    "b",
+    "m"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "star",
+   "the": [
+    {
+     "hinh": "⭐"
+    },
+    {
+     "hinh": "🦭"
+    },
+    {
+     "hinh": "☀️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ s nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "s",
+   "en": "S"
+  }
+ ]
+}

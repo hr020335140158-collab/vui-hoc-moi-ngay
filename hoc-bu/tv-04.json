@@ -1,0 +1,87 @@
+{
+ "ngay": "tv-04",
+ "nguon": "padlet",
+ "tieuDe": "Chữ tr",
+ "hinh": "🎋",
+ "tomTat": "Tiếng Việt: chữ tr. Đọc âm, đọc tiếng có dấu, ghép hình với từ tre, trà, trời.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: tr, tre",
+   "noi": "tre",
+   "doc": "Con đọc theo nhé: trờ. tre",
+   "hinh": "🎋",
+   "chu": "tr"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ tr nhé",
+   "doc": "Con tô chữ trờ nhé",
+   "chu": "tr"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: trờ. trờ",
+   "the": [
+    "tr",
+    "t",
+    "v"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: trì, trí, trị",
+   "chu": "trì · trí · trị"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: trí. trí",
+   "the": [
+    "trì",
+    "trí",
+    "trị"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm trờ?",
+   "the": [
+    {
+     "hinh": "🎋",
+     "chu": "tre"
+    },
+    {
+     "hinh": "🐄",
+     "chu": "bò"
+    },
+    {
+     "hinh": "🏠",
+     "chu": "nhà"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🎋",
+     "tre"
+    ],
+    [
+     "🍵",
+     "trà"
+    ],
+    [
+     "🌤️",
+     "trời"
+    ]
+   ]
+  }
+ ]
+}

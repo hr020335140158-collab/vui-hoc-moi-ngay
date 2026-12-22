@@ -1,0 +1,87 @@
+{
+ "ngay": "tv-03",
+ "nguon": "padlet",
+ "tieuDe": "Chữ v",
+ "hinh": "🐘",
+ "tomTat": "Tiếng Việt: chữ v. Đọc âm, đọc tiếng có dấu, ghép hình với từ ví, voi, vé.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: v, ví",
+   "noi": "ví",
+   "doc": "Con đọc theo nhé: vờ. ví",
+   "hinh": "👛",
+   "chu": "v"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ v nhé",
+   "doc": "Con tô chữ vờ nhé",
+   "chu": "v"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: vờ. vờ",
+   "the": [
+    "v",
+    "u",
+    "n"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: vì, ví, vị",
+   "chu": "vì · ví · vị"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: ví. ví",
+   "the": [
+    "vì",
+    "ví",
+    "vị"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm vờ?",
+   "the": [
+    {
+     "hinh": "🐘",
+     "chu": "voi"
+    },
+    {
+     "hinh": "🐓",
+     "chu": "gà"
+    },
+    {
+     "hinh": "🍐",
+     "chu": "lê"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "👛",
+     "ví"
+    ],
+    [
+     "🐘",
+     "voi"
+    ],
+    [
+     "🎫",
+     "vé"
+    ]
+   ]
+  }
+ ]
+}

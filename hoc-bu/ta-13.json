@@ -1,0 +1,109 @@
+{
+ "ngay": "ta-13",
+ "nguon": "padlet",
+ "tieuDe": "Chữ L",
+ "hinh": "🦁",
+ "tomTat": "Tiếng Anh: lion, leaf, lock, lollipop. Từ lấy theo tài liệu cô đăng.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Đây là chữ L. Con nghe và nói theo nhé",
+   "doc": "Con nghe và nói theo nhé",
+   "hinh": "🦁",
+   "chu": "L l",
+   "en": "L. lion",
+   "noi": "lion"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ L nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "L",
+   "en": "L"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🍃",
+   "chu": "leaf",
+   "en": "leaf"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🔒",
+   "chu": "lock",
+   "en": "lock"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "lion",
+   "the": [
+    {
+     "hinh": "🦁"
+    },
+    {
+     "hinh": "🍃"
+    },
+    {
+     "hinh": "🔒"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "leaf",
+   "the": [
+    {
+     "hinh": "🍃"
+    },
+    {
+     "hinh": "🦁"
+    },
+    {
+     "hinh": "🔒"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Từ này bắt đầu bằng chữ nào?",
+   "hinh": "🦁",
+   "en": "lion",
+   "the": [
+    "l",
+    "s",
+    "g"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "lock",
+   "the": [
+    {
+     "hinh": "🔒"
+    },
+    {
+     "hinh": "🦁"
+    },
+    {
+     "hinh": "🍃"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ l nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "l",
+   "en": "L"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "ngay": "tv-01",
+ "nguon": "padlet",
+ "tieuDe": "Chữ i",
+ "hinh": "🐒",
+ "tomTat": "Tiếng Việt: chữ i. Đọc âm, đọc tiếng có dấu, ghép hình với từ ví, mì, khỉ.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: i, ví",
+   "noi": "ví",
+   "doc": "Con đọc theo nhé: i. ví",
+   "hinh": "👛",
+   "chu": "i"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ i nhé",
+   "doc": "Con tô chữ i nhé",
+   "chu": "i"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: i. i",
+   "the": [
+    "i",
+    "u",
+    "o"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: ì, í, ị",
+   "chu": "ì · í · ị"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: í. í",
+   "the": [
+    "ì",
+    "í",
+    "ị"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm i?",
+   "the": [
+    {
+     "hinh": "🐒",
+     "chu": "khỉ"
+    },
+    {
+     "hinh": "🐓",
+     "chu": "gà"
+    },
+    {
+     "hinh": "🐄",
+     "chu": "bò"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "👛",
+     "ví"
+    ],
+    [
+     "🍜",
+     "mì"
+    ],
+    [
+     "🐒",
+     "khỉ"
+    ]
+   ]
+  }
+ ]
+}

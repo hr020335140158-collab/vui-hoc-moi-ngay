@@ -1,0 +1,83 @@
+{
+ "ngay": "tv-23",
+ "nguon": "padlet",
+ "tieuDe": "Chữ kh",
+ "hinh": "🐒",
+ "tomTat": "Tiếng Việt: chữ kh. Đọc âm, đọc tiếng có dấu, ghép hình với từ khỉ, khói.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: kh, khỉ",
+   "noi": "khỉ",
+   "doc": "Con đọc theo nhé: khờ. khỉ",
+   "hinh": "🐒",
+   "chu": "kh"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ kh nhé",
+   "doc": "Con tô chữ khờ nhé",
+   "chu": "kh"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: khờ. khờ",
+   "the": [
+    "kh",
+    "k",
+    "h"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: khè, khé, khẹ",
+   "chu": "khè · khé · khẹ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: khé. khé",
+   "the": [
+    "khè",
+    "khé",
+    "khẹ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm khờ?",
+   "the": [
+    {
+     "hinh": "🐒",
+     "chu": "khỉ"
+    },
+    {
+     "hinh": "🐄",
+     "chu": "bò"
+    },
+    {
+     "hinh": "🍐",
+     "chu": "lê"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🐒",
+     "khỉ"
+    ],
+    [
+     "💨",
+     "khói"
+    ]
+   ]
+  }
+ ]
+}

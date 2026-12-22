@@ -1,0 +1,112 @@
+{
+ "ngay": "ta-09",
+ "nguon": "padlet",
+ "tieuDe": "Hổ con",
+ "hinh": "🐯",
+ "tomTat": "Tiếng Anh: tiger, play, eat, sleep. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🐯",
+   "chu": "tiger",
+   "en": "tiger"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "⚽",
+   "chu": "play",
+   "en": "play"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "tiger",
+   "the": [
+    {
+     "hinh": "🐯"
+    },
+    {
+     "hinh": "⚽"
+    },
+    {
+     "hinh": "🍽️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🍽️",
+   "chu": "eat",
+   "en": "eat"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "play",
+   "the": [
+    {
+     "hinh": "⚽"
+    },
+    {
+     "hinh": "🐯"
+    },
+    {
+     "hinh": "🍽️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "😴",
+   "chu": "sleep",
+   "en": "sleep"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "eat",
+   "the": [
+    {
+     "hinh": "🍽️"
+    },
+    {
+     "hinh": "🐯"
+    },
+    {
+     "hinh": "⚽"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "sleep",
+   "the": [
+    {
+     "hinh": "😴"
+    },
+    {
+     "hinh": "🐯"
+    },
+    {
+     "hinh": "⚽"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo cả câu nhé",
+   "hinh": "⚽",
+   "chu": "I can play.",
+   "en": "I can play."
+  }
+ ]
+}

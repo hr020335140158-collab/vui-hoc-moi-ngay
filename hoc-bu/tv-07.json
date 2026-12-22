@@ -1,0 +1,87 @@
+{
+ "ngay": "tv-07",
+ "nguon": "padlet",
+ "tieuDe": "Chữ c",
+ "hinh": "🦀",
+ "tomTat": "Tiếng Việt: chữ c. Đọc âm, đọc tiếng có dấu, ghép hình với từ cá, cua, cú.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: c, cá",
+   "noi": "cá",
+   "doc": "Con đọc theo nhé: cờ. cá",
+   "hinh": "🐟",
+   "chu": "c"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ c nhé",
+   "doc": "Con tô chữ cờ nhé",
+   "chu": "c"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: cờ. cờ",
+   "the": [
+    "c",
+    "x",
+    "n"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: cò, có, cọ",
+   "chu": "cò · có · cọ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: có. có",
+   "the": [
+    "cò",
+    "có",
+    "cọ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm cờ?",
+   "the": [
+    {
+     "hinh": "🦀",
+     "chu": "cua"
+    },
+    {
+     "hinh": "🐘",
+     "chu": "voi"
+    },
+    {
+     "hinh": "🏠",
+     "chu": "nhà"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🐟",
+     "cá"
+    ],
+    [
+     "🦀",
+     "cua"
+    ],
+    [
+     "🦉",
+     "cú"
+    ]
+   ]
+  }
+ ]
+}

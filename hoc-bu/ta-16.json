@@ -1,0 +1,112 @@
+{
+ "ngay": "ta-16",
+ "nguon": "padlet",
+ "tieuDe": "Mùi hương",
+ "hinh": "👃",
+ "tomTat": "Tiếng Anh: nose, flower, pizza, soap. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "👃",
+   "chu": "nose",
+   "en": "nose"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🌸",
+   "chu": "flower",
+   "en": "flower"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "nose",
+   "the": [
+    {
+     "hinh": "👃"
+    },
+    {
+     "hinh": "🌸"
+    },
+    {
+     "hinh": "🍕"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🍕",
+   "chu": "pizza",
+   "en": "pizza"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "flower",
+   "the": [
+    {
+     "hinh": "🌸"
+    },
+    {
+     "hinh": "👃"
+    },
+    {
+     "hinh": "🍕"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🧼",
+   "chu": "soap",
+   "en": "soap"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "pizza",
+   "the": [
+    {
+     "hinh": "🍕"
+    },
+    {
+     "hinh": "👃"
+    },
+    {
+     "hinh": "🌸"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "soap",
+   "the": [
+    {
+     "hinh": "🧼"
+    },
+    {
+     "hinh": "👃"
+    },
+    {
+     "hinh": "🌸"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo cả câu nhé",
+   "hinh": "🌸",
+   "chu": "I smell a flower.",
+   "en": "I smell a flower."
+  }
+ ]
+}

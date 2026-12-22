@@ -1,0 +1,93 @@
+{
+ "ngay": "tv-25",
+ "nguon": "padlet",
+ "tieuDe": "Vần ua, ưa",
+ "hinh": "🐎",
+ "tomTat": "Tiếng Việt: vần ua, ưa. Đọc âm, đọc tiếng có dấu, ghép hình với từ cua, rùa, ngựa.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: ua, ưa, cua",
+   "noi": "cua",
+   "doc": "Con đọc theo nhé: ua, ưa. cua",
+   "hinh": "🦀",
+   "chu": "ua · ưa"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô vần ua nhé",
+   "doc": "Con tô vần ua nhé",
+   "chu": "ua"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: ưa. ưa",
+   "the": [
+    "ua",
+    "ưa",
+    "ia"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô vần ưa nhé",
+   "doc": "Con tô vần ưa nhé",
+   "chu": "ưa"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: dừa, dứa, dựa",
+   "chu": "dừa · dứa · dựa"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: dứa. dứa",
+   "the": [
+    "dừa",
+    "dứa",
+    "dựa"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có vần ưa?",
+   "the": [
+    {
+     "hinh": "🐎",
+     "chu": "ngựa"
+    },
+    {
+     "hinh": "🐟",
+     "chu": "cá"
+    },
+    {
+     "hinh": "🐐",
+     "chu": "dê"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🦀",
+     "cua"
+    ],
+    [
+     "🐢",
+     "rùa"
+    ],
+    [
+     "🐎",
+     "ngựa"
+    ]
+   ]
+  }
+ ]
+}

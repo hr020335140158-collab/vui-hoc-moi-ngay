@@ -1,0 +1,109 @@
+{
+ "ngay": "ta-10",
+ "nguon": "padlet",
+ "tieuDe": "Chữ F",
+ "hinh": "🐟",
+ "tomTat": "Tiếng Anh: fish, frog, fox, flower. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Đây là chữ F. Con nghe và nói theo nhé",
+   "doc": "Con nghe và nói theo nhé",
+   "hinh": "🐟",
+   "chu": "F f",
+   "en": "F. fish",
+   "noi": "fish"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ F nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "F",
+   "en": "F"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🐸",
+   "chu": "frog",
+   "en": "frog"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🦊",
+   "chu": "fox",
+   "en": "fox"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "fish",
+   "the": [
+    {
+     "hinh": "🐟"
+    },
+    {
+     "hinh": "🐸"
+    },
+    {
+     "hinh": "🦊"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "frog",
+   "the": [
+    {
+     "hinh": "🐸"
+    },
+    {
+     "hinh": "🐟"
+    },
+    {
+     "hinh": "🦊"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Từ này bắt đầu bằng chữ nào?",
+   "hinh": "🐟",
+   "en": "fish",
+   "the": [
+    "f",
+    "s",
+    "m"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "fox",
+   "the": [
+    {
+     "hinh": "🦊"
+    },
+    {
+     "hinh": "🐟"
+    },
+    {
+     "hinh": "🐸"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ f nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "f",
+   "en": "F"
+  }
+ ]
+}

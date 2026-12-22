@@ -1,0 +1,112 @@
+{
+ "ngay": "ta-02",
+ "nguon": "padlet",
+ "tieuDe": "Ở trường",
+ "hinh": "📖",
+ "tomTat": "Tiếng Anh: read, paint, write, sing. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "📖",
+   "chu": "read",
+   "en": "read"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🎨",
+   "chu": "paint",
+   "en": "paint"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "read",
+   "the": [
+    {
+     "hinh": "📖"
+    },
+    {
+     "hinh": "🎨"
+    },
+    {
+     "hinh": "✏️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "✏️",
+   "chu": "write",
+   "en": "write"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "paint",
+   "the": [
+    {
+     "hinh": "🎨"
+    },
+    {
+     "hinh": "📖"
+    },
+    {
+     "hinh": "✏️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🎤",
+   "chu": "sing",
+   "en": "sing"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "write",
+   "the": [
+    {
+     "hinh": "✏️"
+    },
+    {
+     "hinh": "📖"
+    },
+    {
+     "hinh": "🎨"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "sing",
+   "the": [
+    {
+     "hinh": "🎤"
+    },
+    {
+     "hinh": "📖"
+    },
+    {
+     "hinh": "🎨"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo cả câu nhé",
+   "hinh": "📖",
+   "chu": "I like to read.",
+   "en": "I like to read."
+  }
+ ]
+}

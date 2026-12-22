@@ -1,0 +1,87 @@
+{
+ "ngay": "tv-11",
+ "nguon": "padlet",
+ "tieuDe": "Chữ d",
+ "hinh": "🐐",
+ "tomTat": "Tiếng Việt: chữ d. Đọc âm, đọc tiếng có dấu, ghép hình với từ dê, dơi, dưa.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: d, dê",
+   "noi": "dê",
+   "doc": "Con đọc theo nhé: dờ. dê",
+   "hinh": "🐐",
+   "chu": "d"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ d nhé",
+   "doc": "Con tô chữ dờ nhé",
+   "chu": "d"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: dờ. dờ",
+   "the": [
+    "d",
+    "b",
+    "l"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: dì, dí, dị",
+   "chu": "dì · dí · dị"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: dí. dí",
+   "the": [
+    "dì",
+    "dí",
+    "dị"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm dờ?",
+   "the": [
+    {
+     "hinh": "🐐",
+     "chu": "dê"
+    },
+    {
+     "hinh": "🐟",
+     "chu": "cá"
+    },
+    {
+     "hinh": "🐅",
+     "chu": "hổ"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🐐",
+     "dê"
+    ],
+    [
+     "🦇",
+     "dơi"
+    ],
+    [
+     "🍉",
+     "dưa"
+    ]
+   ]
+  }
+ ]
+}

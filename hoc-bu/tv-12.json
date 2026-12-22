@@ -1,0 +1,87 @@
+{
+ "ngay": "tv-12",
+ "nguon": "padlet",
+ "tieuDe": "Chữ đ",
+ "hinh": "🍽️",
+ "tomTat": "Tiếng Việt: chữ đ. Đọc âm, đọc tiếng có dấu, ghép hình với từ đá, đĩa, đũa.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: đ, đá",
+   "noi": "đá",
+   "doc": "Con đọc theo nhé: đờ. đá",
+   "hinh": "🪨",
+   "chu": "đ"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ đ nhé",
+   "doc": "Con tô chữ đờ nhé",
+   "chu": "đ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: đờ. đờ",
+   "the": [
+    "đ",
+    "d",
+    "b"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: đò, đó, đọ",
+   "chu": "đò · đó · đọ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: đó. đó",
+   "the": [
+    "đò",
+    "đó",
+    "đọ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm đờ?",
+   "the": [
+    {
+     "hinh": "🍽️",
+     "chu": "đĩa"
+    },
+    {
+     "hinh": "🐓",
+     "chu": "gà"
+    },
+    {
+     "hinh": "🐘",
+     "chu": "voi"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🪨",
+     "đá"
+    ],
+    [
+     "🍽️",
+     "đĩa"
+    ],
+    [
+     "🥢",
+     "đũa"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "ngay": "tv-10",
+ "nguon": "padlet",
+ "tieuDe": "Chữ a, ă, â",
+ "hinh": "🐓",
+ "tomTat": "Tiếng Việt: chữ a, ă, â. Đọc âm, đọc tiếng có dấu, ghép hình với từ gà, cá, lá.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: a, ă, â, gà",
+   "noi": "gà",
+   "doc": "Con đọc theo nhé: a, á, ớ. gà",
+   "hinh": "🐓",
+   "chu": "a · ă · â"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ a nhé",
+   "doc": "Con tô chữ a nhé",
+   "chu": "a"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: ớ. ớ",
+   "the": [
+    "a",
+    "ă",
+    "â"
+   ],
+   "dung": 2
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ ă nhé",
+   "doc": "Con tô chữ á nhé",
+   "chu": "ă"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: cà, cá, cạ",
+   "chu": "cà · cá · cạ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: cá. cá",
+   "the": [
+    "cà",
+    "cá",
+    "cạ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm a?",
+   "the": [
+    {
+     "hinh": "🐓",
+     "chu": "gà"
+    },
+    {
+     "hinh": "🐐",
+     "chu": "dê"
+    },
+    {
+     "hinh": "🐄",
+     "chu": "bò"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🐓",
+     "gà"
+    ],
+    [
+     "🐟",
+     "cá"
+    ],
+    [
+     "🍃",
+     "lá"
+    ]
+   ]
+  }
+ ]
+}

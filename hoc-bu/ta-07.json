@@ -1,0 +1,112 @@
+{
+ "ngay": "ta-07",
+ "nguon": "padlet",
+ "tieuDe": "Thời tiết",
+ "hinh": "☀️",
+ "tomTat": "Tiếng Anh: sunny, raining, snowing, cloudy. Từ lấy theo tài liệu cô đăng.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "☀️",
+   "chu": "sunny",
+   "en": "sunny"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🌧️",
+   "chu": "raining",
+   "en": "raining"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "sunny",
+   "the": [
+    {
+     "hinh": "☀️"
+    },
+    {
+     "hinh": "🌧️"
+    },
+    {
+     "hinh": "❄️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "❄️",
+   "chu": "snowing",
+   "en": "snowing"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "raining",
+   "the": [
+    {
+     "hinh": "🌧️"
+    },
+    {
+     "hinh": "☀️"
+    },
+    {
+     "hinh": "❄️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "☁️",
+   "chu": "cloudy",
+   "en": "cloudy"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "snowing",
+   "the": [
+    {
+     "hinh": "❄️"
+    },
+    {
+     "hinh": "☀️"
+    },
+    {
+     "hinh": "🌧️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "cloudy",
+   "the": [
+    {
+     "hinh": "☁️"
+    },
+    {
+     "hinh": "☀️"
+    },
+    {
+     "hinh": "🌧️"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo cả câu nhé",
+   "hinh": "☀️",
+   "chu": "It is sunny.",
+   "en": "It is sunny."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "ngay": "ta-03",
+ "nguon": "padlet",
+ "tieuDe": "Đường đến trường",
+ "hinh": "🚌",
+ "tomTat": "Tiếng Anh: bus, car, bike, walk. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🚌",
+   "chu": "bus",
+   "en": "bus"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🚗",
+   "chu": "car",
+   "en": "car"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "bus",
+   "the": [
+    {
+     "hinh": "🚌"
+    },
+    {
+     "hinh": "🚗"
+    },
+    {
+     "hinh": "🚲"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🚲",
+   "chu": "bike",
+   "en": "bike"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "car",
+   "the": [
+    {
+     "hinh": "🚗"
+    },
+    {
+     "hinh": "🚌"
+    },
+    {
+     "hinh": "🚲"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🚶",
+   "chu": "walk",
+   "en": "walk"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "bike",
+   "the": [
+    {
+     "hinh": "🚲"
+    },
+    {
+     "hinh": "🚌"
+    },
+    {
+     "hinh": "🚗"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "walk",
+   "the": [
+    {
+     "hinh": "🚶"
+    },
+    {
+     "hinh": "🚌"
+    },
+    {
+     "hinh": "🚗"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo cả câu nhé",
+   "hinh": "🚌",
+   "chu": "I go by bus.",
+   "en": "I go by bus."
+  }
+ ]
+}

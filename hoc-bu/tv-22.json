@@ -1,0 +1,87 @@
+{
+ "ngay": "tv-22",
+ "nguon": "padlet",
+ "tieuDe": "Chữ ph",
+ "hinh": "⛴️",
+ "tomTat": "Tiếng Việt: chữ ph. Đọc âm, đọc tiếng có dấu, ghép hình với từ phở, phà, phố.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: ph, phở",
+   "noi": "phở",
+   "doc": "Con đọc theo nhé: phờ. phở",
+   "hinh": "🍜",
+   "chu": "ph"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ ph nhé",
+   "doc": "Con tô chữ phờ nhé",
+   "chu": "ph"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: phờ. phờ",
+   "the": [
+    "ph",
+    "b",
+    "h"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: phò, phó, phọ",
+   "chu": "phò · phó · phọ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: phó. phó",
+   "the": [
+    "phò",
+    "phó",
+    "phọ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm phờ?",
+   "the": [
+    {
+     "hinh": "⛴️",
+     "chu": "phà"
+    },
+    {
+     "hinh": "🐓",
+     "chu": "gà"
+    },
+    {
+     "hinh": "🐐",
+     "chu": "dê"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🍜",
+     "phở"
+    ],
+    [
+     "⛴️",
+     "phà"
+    ],
+    [
+     "🏙️",
+     "phố"
+    ]
+   ]
+  }
+ ]
+}

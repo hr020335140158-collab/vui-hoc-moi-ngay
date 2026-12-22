@@ -1,0 +1,93 @@
+{
+ "ngay": "tv-06",
+ "nguon": "padlet",
+ "tieuDe": "Chữ o, ô, ơ",
+ "hinh": "🐅",
+ "tomTat": "Tiếng Việt: chữ o, ô, ơ. Đọc âm, đọc tiếng có dấu, ghép hình với từ bò, hổ, nơ.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: o, ô, ơ, bò",
+   "noi": "bò",
+   "doc": "Con đọc theo nhé: o, ô, ơ. bò",
+   "hinh": "🐄",
+   "chu": "o · ô · ơ"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ o nhé",
+   "doc": "Con tô chữ o nhé",
+   "chu": "o"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: ơ. ơ",
+   "the": [
+    "o",
+    "ô",
+    "ơ"
+   ],
+   "dung": 2
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ ô nhé",
+   "doc": "Con tô chữ ô nhé",
+   "chu": "ô"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: mồ, mổ, mộ",
+   "chu": "mồ · mổ · mộ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: mổ. mổ",
+   "the": [
+    "mồ",
+    "mổ",
+    "mộ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm ô?",
+   "the": [
+    {
+     "hinh": "🐅",
+     "chu": "hổ"
+    },
+    {
+     "hinh": "🐟",
+     "chu": "cá"
+    },
+    {
+     "hinh": "🐐",
+     "chu": "dê"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🐄",
+     "bò"
+    ],
+    [
+     "🐅",
+     "hổ"
+    ],
+    [
+     "🎀",
+     "nơ"
+    ]
+   ]
+  }
+ ]
+}

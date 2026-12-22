@@ -1,0 +1,87 @@
+{
+ "ngay": "tv-02",
+ "nguon": "padlet",
+ "tieuDe": "Chữ t",
+ "hinh": "👂",
+ "tomTat": "Tiếng Việt: chữ t. Đọc âm, đọc tiếng có dấu, ghép hình với từ tai, tỏi, ti vi.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: t, tai",
+   "noi": "tai",
+   "doc": "Con đọc theo nhé: tờ. tai",
+   "hinh": "👂",
+   "chu": "t"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ t nhé",
+   "doc": "Con tô chữ tờ nhé",
+   "chu": "t"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: tờ. tờ",
+   "the": [
+    "t",
+    "l",
+    "i"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: tì, tí, tị",
+   "chu": "tì · tí · tị"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: tí. tí",
+   "the": [
+    "tì",
+    "tí",
+    "tị"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm tờ?",
+   "the": [
+    {
+     "hinh": "👂",
+     "chu": "tai"
+    },
+    {
+     "hinh": "🐟",
+     "chu": "cá"
+    },
+    {
+     "hinh": "🐐",
+     "chu": "dê"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "👂",
+     "tai"
+    ],
+    [
+     "🧄",
+     "tỏi"
+    ],
+    [
+     "📺",
+     "ti vi"
+    ]
+   ]
+  }
+ ]
+}

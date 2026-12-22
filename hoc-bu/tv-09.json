@@ -1,0 +1,92 @@
+{
+ "ngay": "tv-09",
+ "nguon": "padlet",
+ "tieuDe": "Chữ e, ê",
+ "hinh": "🐐",
+ "tomTat": "Tiếng Việt: chữ e, ê. Đọc âm, đọc tiếng có dấu, ghép hình với từ xe, dê, lê.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: e, ê, xe",
+   "noi": "xe",
+   "doc": "Con đọc theo nhé: e, ê. xe",
+   "hinh": "🚗",
+   "chu": "e · ê"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ e nhé",
+   "doc": "Con tô chữ e nhé",
+   "chu": "e"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: ê. ê",
+   "the": [
+    "e",
+    "ê"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ ê nhé",
+   "doc": "Con tô chữ ê nhé",
+   "chu": "ê"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: bè, bé, bẹ",
+   "chu": "bè · bé · bẹ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: bé. bé",
+   "the": [
+    "bè",
+    "bé",
+    "bẹ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm ê?",
+   "the": [
+    {
+     "hinh": "🐐",
+     "chu": "dê"
+    },
+    {
+     "hinh": "🐟",
+     "chu": "cá"
+    },
+    {
+     "hinh": "🐅",
+     "chu": "hổ"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🚗",
+     "xe"
+    ],
+    [
+     "🐐",
+     "dê"
+    ],
+    [
+     "🍐",
+     "lê"
+    ]
+   ]
+  }
+ ]
+}

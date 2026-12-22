@@ -1,0 +1,83 @@
+{
+ "ngay": "tv-08",
+ "nguon": "padlet",
+ "tieuDe": "Chữ x",
+ "hinh": "🚗",
+ "tomTat": "Tiếng Việt: chữ x. Đọc âm, đọc tiếng có dấu, ghép hình với từ xe, xô.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: x, xe",
+   "noi": "xe",
+   "doc": "Con đọc theo nhé: xờ. xe",
+   "hinh": "🚗",
+   "chu": "x"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ x nhé",
+   "doc": "Con tô chữ xờ nhé",
+   "chu": "x"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: xờ. xờ",
+   "the": [
+    "x",
+    "c",
+    "v"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: xò, xó, xọ",
+   "chu": "xò · xó · xọ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: xó. xó",
+   "the": [
+    "xò",
+    "xó",
+    "xọ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm xờ?",
+   "the": [
+    {
+     "hinh": "🚗",
+     "chu": "xe"
+    },
+    {
+     "hinh": "🐓",
+     "chu": "gà"
+    },
+    {
+     "hinh": "🍃",
+     "chu": "lá"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🚗",
+     "xe"
+    ],
+    [
+     "🪣",
+     "xô"
+    ]
+   ]
+  }
+ ]
+}

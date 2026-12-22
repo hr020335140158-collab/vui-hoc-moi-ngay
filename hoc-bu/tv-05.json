@@ -1,0 +1,87 @@
+{
+ "ngay": "tv-05",
+ "nguon": "padlet",
+ "tieuDe": "Chữ s",
+ "hinh": "🐺",
+ "tomTat": "Tiếng Việt: chữ s. Đọc âm, đọc tiếng có dấu, ghép hình với từ sữa, sói, sò.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: s, sữa",
+   "noi": "sữa",
+   "doc": "Con đọc theo nhé: sờ. sữa",
+   "hinh": "🥛",
+   "chu": "s"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ s nhé",
+   "doc": "Con tô chữ sờ nhé",
+   "chu": "s"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: sờ. sờ",
+   "the": [
+    "s",
+    "c",
+    "v"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: sù, sú, sụ",
+   "chu": "sù · sú · sụ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: sú. sú",
+   "the": [
+    "sù",
+    "sú",
+    "sụ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm sờ?",
+   "the": [
+    {
+     "hinh": "🐺",
+     "chu": "sói"
+    },
+    {
+     "hinh": "🐟",
+     "chu": "cá"
+    },
+    {
+     "hinh": "🍐",
+     "chu": "lê"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🥛",
+     "sữa"
+    ],
+    [
+     "🐺",
+     "sói"
+    ],
+    [
+     "🐚",
+     "sò"
+    ]
+   ]
+  }
+ ]
+}

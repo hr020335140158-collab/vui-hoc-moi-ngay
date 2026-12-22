@@ -1,0 +1,109 @@
+{
+ "ngay": "ta-12",
+ "nguon": "padlet",
+ "tieuDe": "Chữ G",
+ "hinh": "🐐",
+ "tomTat": "Tiếng Anh: goat, girl, grass, kangaroo. Từ lấy theo tài liệu cô đăng.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Đây là chữ G. Con nghe và nói theo nhé",
+   "doc": "Con nghe và nói theo nhé",
+   "hinh": "🐐",
+   "chu": "G g",
+   "en": "G. goat",
+   "noi": "goat"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ G nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "G",
+   "en": "G"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "👧",
+   "chu": "girl",
+   "en": "girl"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con nghe và nói theo nhé",
+   "hinh": "🌿",
+   "chu": "grass",
+   "en": "grass"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "goat",
+   "the": [
+    {
+     "hinh": "🐐"
+    },
+    {
+     "hinh": "👧"
+    },
+    {
+     "hinh": "🌿"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "girl",
+   "the": [
+    {
+     "hinh": "👧"
+    },
+    {
+     "hinh": "🐐"
+    },
+    {
+     "hinh": "🌿"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Từ này bắt đầu bằng chữ nào?",
+   "hinh": "🐐",
+   "en": "goat",
+   "the": [
+    "g",
+    "s",
+    "m"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn hình đúng nhé",
+   "en": "grass",
+   "the": [
+    {
+     "hinh": "🌿"
+    },
+    {
+     "hinh": "🐐"
+    },
+    {
+     "hinh": "👧"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ g nhé",
+   "doc": "Con tô chữ này nhé",
+   "chu": "g",
+   "en": "G"
+  }
+ ]
+}

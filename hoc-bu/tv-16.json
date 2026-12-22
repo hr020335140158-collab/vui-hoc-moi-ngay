@@ -1,0 +1,93 @@
+{
+ "ngay": "tv-16",
+ "nguon": "padlet",
+ "tieuDe": "Chữ g, gh",
+ "hinh": "🪑",
+ "tomTat": "Tiếng Việt: chữ g, gh. Đọc âm, đọc tiếng có dấu, ghép hình với từ gà, gỗ, ghế.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: g, gh, gà",
+   "noi": "gà",
+   "doc": "Con đọc theo nhé: gờ, gờ kép. gà",
+   "hinh": "🐓",
+   "chu": "g · gh"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ g nhé",
+   "doc": "Con tô chữ gờ nhé",
+   "chu": "g"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: gờ kép. gờ kép",
+   "the": [
+    "g",
+    "gh",
+    "c"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ gh nhé",
+   "doc": "Con tô chữ gờ kép nhé",
+   "chu": "gh"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: gồ, gố, gộ",
+   "chu": "gồ · gố · gộ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: gố. gố",
+   "the": [
+    "gồ",
+    "gố",
+    "gộ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm gờ?",
+   "the": [
+    {
+     "hinh": "🪑",
+     "chu": "ghế"
+    },
+    {
+     "hinh": "🐟",
+     "chu": "cá"
+    },
+    {
+     "hinh": "🍐",
+     "chu": "lê"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🐓",
+     "gà"
+    ],
+    [
+     "🪵",
+     "gỗ"
+    ],
+    [
+     "🪑",
+     "ghế"
+    ]
+   ]
+  }
+ ]
+}

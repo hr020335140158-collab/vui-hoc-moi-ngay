@@ -1,0 +1,87 @@
+{
+ "ngay": "tv-21",
+ "nguon": "padlet",
+ "tieuDe": "Chữ ch",
+ "hinh": "🐶",
+ "tomTat": "Tiếng Việt: chữ ch. Đọc âm, đọc tiếng có dấu, ghép hình với từ chó, chổi, chìa.",
+ "bai": [
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: ch, chó",
+   "noi": "chó",
+   "doc": "Con đọc theo nhé: chờ. chó",
+   "hinh": "🐶",
+   "chu": "ch"
+  },
+  {
+   "kieu": "to",
+   "loi": "Con tô chữ ch nhé",
+   "doc": "Con tô chữ chờ nhé",
+   "chu": "ch"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: chờ. chờ",
+   "the": [
+    "ch",
+    "c",
+    "h"
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: chò, chó, chọ",
+   "chu": "chò · chó · chọ"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: chó. chó",
+   "the": [
+    "chò",
+    "chó",
+    "chọ"
+   ],
+   "dung": 1
+  },
+  {
+   "kieu": "chon",
+   "loi": "Hình nào có âm chờ?",
+   "the": [
+    {
+     "hinh": "🐶",
+     "chu": "chó"
+    },
+    {
+     "hinh": "🐘",
+     "chu": "voi"
+    },
+    {
+     "hinh": "🐅",
+     "chu": "hổ"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "ghep",
+   "loi": "Con ghép hình với chữ đúng nhé",
+   "cap": [
+    [
+     "🐶",
+     "chó"
+    ],
+    [
+     "🧹",
+     "chổi"
+    ],
+    [
+     "🔑",
+     "chìa"
+    ]
+   ]
+  }
+ ]
+}
