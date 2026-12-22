@@ -2,78 +2,84 @@
  "ngay": "tv-09",
  "nguon": "padlet",
  "tieuDe": "Chữ e, ê",
- "hinh": "🐐",
- "tomTat": "Tiếng Việt: chữ e, ê. Đọc âm, đọc tiếng có dấu, ghép hình với từ xe, dê, lê.",
+ "hinh": "🚗",
+ "tomTat": "Tiếng Việt: chữ e, ê. Đủ phần luyện đọc tiếng, từ ngữ, câu theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: e, ê, xe",
-   "noi": "xe",
-   "doc": "Con đọc theo nhé: e, ê. xe",
-   "hinh": "🚗",
-   "chu": "e · ê"
+   "loi": "Con đọc theo nhé: xe, ve, vé",
+   "chu": "xe · ve · vé"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: ê. ê",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: ve. ve",
    "the": [
-    "e",
-    "ê"
+    "xe",
+    "ve",
+    "vé"
    ],
    "dung": 1
   },
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: bè, bé, bẹ",
-   "chu": "bè · bé · bẹ"
+   "loi": "Con đọc theo nhé: vẻ, mè, về",
+   "chu": "vẻ · mè · về"
   },
   {
-   "kieu": "chon",
-   "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: bé. bé",
-   "the": [
-    "bè",
-    "bé",
-    "bẹ"
-   ],
-   "dung": 1
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: vế, tê, tể, trễ",
+   "chu": "vế · tê · tể · trễ"
   },
   {
-   "kieu": "chon",
-   "loi": "Hình nào có âm ê?",
-   "the": [
-    {
-     "hinh": "🐐",
-     "chu": "dê"
-    },
-    {
-     "hinh": "🐟",
-     "chu": "cá"
-    },
-    {
-     "hinh": "🐅",
-     "chu": "hổ"
-    }
-   ],
-   "dung": 0
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: vở vẽ",
+   "hinh": "🎨",
+   "chu": "vở vẽ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: rễ tre",
+   "hinh": "🎋",
+   "chu": "rễ tre"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: xe ô tô",
+   "hinh": "🚗",
+   "chu": "xe ô tô"
   },
   {
    "kieu": "ghep",
    "loi": "Con ghép hình với chữ đúng nhé",
    "cap": [
     [
+     "🎨",
+     "vở vẽ"
+    ],
+    [
+     "🎋",
+     "rễ tre"
+    ],
+    [
      "🚗",
-     "xe"
-    ],
-    [
-     "🐐",
-     "dê"
-    ],
-    [
-     "🍐",
-     "lê"
+     "xe ô tô"
     ]
+   ]
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Trí có vở vẽ",
+   "hinh": "🎨",
+   "chu": "Trí có vở vẽ."
+  },
+  {
+   "kieu": "xep",
+   "loi": "Con xếp thành câu nhé: Trí có vở vẽ",
+   "thuTu": [
+    "Trí",
+    "có",
+    "vở vẽ"
    ]
   }
  ]

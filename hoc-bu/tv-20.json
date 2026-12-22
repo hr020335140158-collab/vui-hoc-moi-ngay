@@ -3,74 +3,96 @@
  "nguon": "padlet",
  "tieuDe": "Chữ nh",
  "hinh": "🍇",
- "tomTat": "Tiếng Việt: chữ nh. Đọc âm, đọc tiếng có dấu, ghép hình với từ nhà, nho.",
+ "tomTat": "Tiếng Việt: chữ nh. Đủ phần luyện đọc tiếng, từ ngữ, câu theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: nh, nhà",
-   "noi": "nhà",
-   "doc": "Con đọc theo nhé: nhờ. nhà",
-   "hinh": "🏠",
-   "chu": "nh"
+   "loi": "Con đọc theo nhé: nho, nhỏ, nhô",
+   "chu": "nho · nhỏ · nhô"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: nhờ. nhờ",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: nhỏ. nhỏ",
    "the": [
-    "nh",
-    "n",
-    "h"
-   ],
-   "dung": 0
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: nhà, nhá, nhạ",
-   "chu": "nhà · nhá · nhạ"
-  },
-  {
-   "kieu": "chon",
-   "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: nhá. nhá",
-   "the": [
-    "nhà",
-    "nhá",
-    "nhạ"
+    "nho",
+    "nhỏ",
+    "nhô"
    ],
    "dung": 1
   },
   {
-   "kieu": "chon",
-   "loi": "Hình nào có âm nhờ?",
-   "the": [
-    {
-     "hinh": "🍇",
-     "chu": "nho"
-    },
-    {
-     "hinh": "🐟",
-     "chu": "cá"
-    },
-    {
-     "hinh": "🐐",
-     "chu": "dê"
-    }
-   ],
-   "dung": 0
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: nha, nhà",
+   "chu": "nha · nhà"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: nhẹ, nhé",
+   "chu": "nhẹ · nhé"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: quả nho",
+   "hinh": "🍇",
+   "chu": "quả nho"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: nha sĩ",
+   "hinh": "🦷",
+   "chu": "nha sĩ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: nhà lá",
+   "hinh": "🛖",
+   "chu": "nhà lá"
   },
   {
    "kieu": "ghep",
    "loi": "Con ghép hình với chữ đúng nhé",
    "cap": [
     [
-     "🏠",
-     "nhà"
+     "🍇",
+     "quả nho"
     ],
     [
-     "🍇",
-     "nho"
+     "🦷",
+     "nha sĩ"
+    ],
+    [
+     "🛖",
+     "nhà lá"
     ]
+   ]
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Bé Hà đi xa",
+   "hinh": "🧳",
+   "chu": "Bé Hà đi xa"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Bé nhớ nhà quá",
+   "hinh": "🏠",
+   "chu": "Bé nhớ nhà quá"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Hà trở về nhà",
+   "hinh": "🏡",
+   "chu": "Hà trở về nhà."
+  },
+  {
+   "kieu": "xep",
+   "loi": "Con xếp thành câu nhé: Bé nhớ nhà quá",
+   "thuTu": [
+    "Bé",
+    "nhớ",
+    "nhà",
+    "quá"
    ]
   }
  ]

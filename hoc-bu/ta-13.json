@@ -3,20 +3,42 @@
  "nguon": "padlet",
  "tieuDe": "Chữ L",
  "hinh": "🦁",
- "tomTat": "Tiếng Anh: lion, leaf, lock, lollipop. Từ lấy theo tài liệu cô đăng.",
+ "tomTat": "Tiếng Anh: 13 trong 18 từ bắt đầu bằng L ở ảnh cô gửi (bỏ leek, lime, lid, lap, land vì không có hình minh họa rõ).",
  "bai": [
   {
    "kieu": "doctheo",
    "loi": "This is the letter L. Listen and say.",
    "hinh": "🦁",
-   "chu": "L l",
+   "chu": "Ll lion",
+   "am": "/ˈlaɪən/",
+   "viet": "sư tử",
    "en": "lion"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "🐑",
+   "chu": "lamb",
+   "am": "/læm/",
+   "viet": "cừu con",
+   "en": "lamb"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "🥬",
+   "chu": "lettuce",
+   "am": "/ˈlɛtəs/",
+   "viet": "rau xà lách",
+   "en": "lettuce"
   },
   {
    "kieu": "doctheo",
    "loi": "Listen and say.",
    "hinh": "🍃",
    "chu": "leaf",
+   "am": "/lif/",
+   "viet": "chiếc lá",
    "en": "leaf"
   },
   {
@@ -24,21 +46,41 @@
    "loi": "Listen and say.",
    "hinh": "🔒",
    "chu": "lock",
+   "am": "/lɑk/",
+   "viet": "ổ khóa",
    "en": "lock"
   },
   {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "🦵",
+   "chu": "leg",
+   "am": "/lɛɡ/",
+   "viet": "cái chân",
+   "en": "leg"
+  },
+  {
    "kieu": "chon",
    "loi": "Listen and choose the picture.",
-   "en": "lion",
+   "en": "lamp",
    "the": [
     {
-     "hinh": "🦁"
+     "hinh": "💡",
+     "chu": "lamp",
+     "am": "/læmp/",
+     "viet": "cái đèn"
     },
     {
-     "hinh": "🍃"
+     "hinh": "🔒",
+     "chu": "lock",
+     "am": "/lɑk/",
+     "viet": "ổ khóa"
     },
     {
-     "hinh": "🔒"
+     "hinh": "🦁",
+     "chu": "lion",
+     "am": "/ˈlaɪən/",
+     "viet": "sư tử"
     }
    ],
    "dung": 0
@@ -46,45 +88,155 @@
   {
    "kieu": "chon",
    "loi": "Listen and choose the picture.",
-   "en": "leaf",
+   "en": "lip",
    "the": [
     {
-     "hinh": "🍃"
+     "hinh": "👄",
+     "chu": "lip",
+     "am": "/lɪp/",
+     "viet": "môi"
     },
     {
-     "hinh": "🦁"
+     "hinh": "🦵",
+     "chu": "leg",
+     "am": "/lɛɡ/",
+     "viet": "cái chân"
     },
     {
-     "hinh": "🔒"
+     "hinh": "🍃",
+     "chu": "leaf",
+     "am": "/lif/",
+     "viet": "chiếc lá"
     }
    ],
    "dung": 0
   },
   {
    "kieu": "chon",
-   "loi": "Listen. Which letter does it start with?",
-   "hinh": "🦁",
-   "en": "lion",
+   "loi": "Listen and choose the picture.",
+   "en": "lake",
    "the": [
-    "l",
-    "s",
-    "g"
+    {
+     "hinh": "🏞️",
+     "chu": "lake",
+     "am": "/leɪk/",
+     "viet": "hồ nước"
+    },
+    {
+     "hinh": "🍃",
+     "chu": "leaf",
+     "am": "/lif/",
+     "viet": "chiếc lá"
+    },
+    {
+     "hinh": "🐑",
+     "chu": "lamb",
+     "am": "/læm/",
+     "viet": "cừu con"
+    }
    ],
    "dung": 0
   },
   {
    "kieu": "chon",
    "loi": "Listen and choose the picture.",
-   "en": "lock",
+   "en": "lollipop",
    "the": [
     {
-     "hinh": "🔒"
+     "hinh": "🍭",
+     "chu": "lollipop",
+     "am": "/ˈlɑliˌpɑp/",
+     "viet": "kẹo mút"
     },
     {
-     "hinh": "🦁"
+     "hinh": "🥬",
+     "chu": "lettuce",
+     "am": "/ˈlɛtəs/",
+     "viet": "rau xà lách"
     },
     {
-     "hinh": "🍃"
+     "hinh": "💡",
+     "chu": "lamp",
+     "am": "/læmp/",
+     "viet": "cái đèn"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Listen and choose the picture.",
+   "en": "laptop",
+   "the": [
+    {
+     "hinh": "💻",
+     "chu": "laptop",
+     "am": "/ˈlæpˌtɑp/",
+     "viet": "máy tính xách tay"
+    },
+    {
+     "hinh": "🧳",
+     "chu": "luggage",
+     "am": "/ˈlʌɡɪdʒ/",
+     "viet": "hành lý"
+    },
+    {
+     "hinh": "🔒",
+     "chu": "lock",
+     "am": "/lɑk/",
+     "viet": "ổ khóa"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Listen and choose the picture.",
+   "en": "luggage",
+   "the": [
+    {
+     "hinh": "🧳",
+     "chu": "luggage",
+     "am": "/ˈlʌɡɪdʒ/",
+     "viet": "hành lý"
+    },
+    {
+     "hinh": "🪜",
+     "chu": "ladder",
+     "am": "/ˈlædər/",
+     "viet": "cái thang"
+    },
+    {
+     "hinh": "💻",
+     "chu": "laptop",
+     "am": "/ˈlæpˌtɑp/",
+     "viet": "máy tính xách tay"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Listen and choose the picture.",
+   "en": "ladder",
+   "the": [
+    {
+     "hinh": "🪜",
+     "chu": "ladder",
+     "am": "/ˈlædər/",
+     "viet": "cái thang"
+    },
+    {
+     "hinh": "🦵",
+     "chu": "leg",
+     "am": "/lɛɡ/",
+     "viet": "cái chân"
+    },
+    {
+     "hinh": "🍭",
+     "chu": "lollipop",
+     "am": "/ˈlɑliˌpɑp/",
+     "viet": "kẹo mút"
     }
    ],
    "dung": 0

@@ -5,13 +5,13 @@
   "nguon": "zalo",
   "tomTat": "Tiếng Anh: chữ i với 4 từ igloo, insect, iguana, ink; phân biệt hard (cứng) và soft (mềm). Cô nhờ quay video con phát âm và gửi lên Padlet của lớp.",
   "bai": [
-    {"kieu": "doctheo", "loi": "This is the letter I. Listen and say.", "hinh": "🐜", "chu": "I i", "en": "insect"},
-    {"kieu": "doctheo", "loi": "Listen and say.", "hinh": "🧊", "chu": "igloo", "en": "igloo"},
-    {"kieu": "doctheo", "loi": "Listen and say.", "hinh": "🦎", "chu": "iguana", "en": "iguana"},
-    {"kieu": "chon", "loi": "Listen and choose the picture.", "en": "insect", "the": ["🐜", "🦎", "🖋️"], "dung": 0},
-    {"kieu": "chon", "loi": "Listen and choose the picture.", "en": "iguana", "the": ["🖋️", "🐜", "🦎"], "dung": 2},
-    {"kieu": "chon", "loi": "Listen and choose the picture.", "en": "ink", "the": ["🧊", "🖋️", "🐜"], "dung": 1},
-    {"kieu": "doctheo", "loi": "Listen and say.", "hinh": "🪨", "chu": "hard", "en": "hard"},
-    {"kieu": "chon", "loi": "Listen. Which one is this?", "en": "soft", "the": [{"hinh": "🪨", "chu": "hard"}, {"hinh": "☁️", "chu": "soft"}], "dung": 1}
+    {"kieu": "doctheo", "loi": "This is the letter I. Listen and say.", "hinh": "🐜", "chu": "Ii insect", "en": "insect", "am": "/ˈɪnsɛkt/", "viet": "côn trùng"},
+    {"kieu": "doctheo", "loi": "Listen and say.", "hinh": "🧊", "chu": "igloo", "en": "igloo", "am": "/ˈɪɡlu/", "viet": "nhà tuyết"},
+    {"kieu": "doctheo", "loi": "Listen and say.", "hinh": "🦎", "chu": "iguana", "en": "iguana", "am": "/ɪˈɡwɑnə/", "viet": "kỳ nhông"},
+    {"kieu": "chon", "loi": "Listen and choose the picture.", "en": "insect", "the": [{"hinh": "🐜", "chu": "insect", "am": "/ˈɪnsɛkt/", "viet": "côn trùng"}, {"hinh": "🦎", "chu": "iguana", "am": "/ɪˈɡwɑnə/", "viet": "kỳ nhông"}, {"hinh": "🖋️", "chu": "ink", "am": "/ɪŋk/", "viet": "mực"}], "dung": 0},
+    {"kieu": "chon", "loi": "Listen and choose the picture.", "en": "iguana", "the": [{"hinh": "🖋️", "chu": "ink", "am": "/ɪŋk/", "viet": "mực"}, {"hinh": "🐜", "chu": "insect", "am": "/ˈɪnsɛkt/", "viet": "côn trùng"}, {"hinh": "🦎", "chu": "iguana", "am": "/ɪˈɡwɑnə/", "viet": "kỳ nhông"}], "dung": 2},
+    {"kieu": "chon", "loi": "Listen and choose the picture.", "en": "ink", "the": [{"hinh": "🧊", "chu": "igloo", "am": "/ˈɪɡlu/", "viet": "nhà tuyết"}, {"hinh": "🖋️", "chu": "ink", "am": "/ɪŋk/", "viet": "mực"}, {"hinh": "🐜", "chu": "insect", "am": "/ˈɪnsɛkt/", "viet": "côn trùng"}], "dung": 1},
+    {"kieu": "doctheo", "loi": "Listen and say.", "hinh": "🪨", "chu": "hard", "en": "hard", "am": "/hɑrd/", "viet": "cứng"},
+    {"kieu": "chon", "loi": "Listen. Which one is this?", "en": "soft", "the": [{"hinh": "🪨", "chu": "hard", "am": "/hɑrd/", "viet": "cứng"}, {"hinh": "☁️", "chu": "soft", "am": "/sɔft/", "viet": "mềm"}], "dung": 1}
   ]
 }

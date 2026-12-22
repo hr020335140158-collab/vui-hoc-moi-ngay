@@ -2,62 +2,56 @@
  "ngay": "tv-22",
  "nguon": "padlet",
  "tieuDe": "Chữ ph",
- "hinh": "⛴️",
- "tomTat": "Tiếng Việt: chữ ph. Đọc âm, đọc tiếng có dấu, ghép hình với từ phở, phà, phố.",
+ "hinh": "🍜",
+ "tomTat": "Tiếng Việt: chữ ph. Đủ phần luyện đọc tiếng, từ ngữ, câu theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: ph, phở",
-   "noi": "phở",
-   "doc": "Con đọc theo nhé: phờ. phở",
-   "hinh": "🍜",
-   "chu": "ph"
+   "loi": "Con đọc theo nhé: pha, phà",
+   "chu": "pha · phà"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: phờ. phờ",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: phà. phà",
    "the": [
-    "ph",
-    "b",
-    "h"
-   ],
-   "dung": 0
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: phò, phó, phọ",
-   "chu": "phò · phó · phọ"
-  },
-  {
-   "kieu": "chon",
-   "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: phó. phó",
-   "the": [
-    "phò",
-    "phó",
-    "phọ"
+    "pha",
+    "phà"
    ],
    "dung": 1
   },
   {
-   "kieu": "chon",
-   "loi": "Hình nào có âm phờ?",
-   "the": [
-    {
-     "hinh": "⛴️",
-     "chu": "phà"
-    },
-    {
-     "hinh": "🐓",
-     "chu": "gà"
-    },
-    {
-     "hinh": "🐐",
-     "chu": "dê"
-    }
-   ],
-   "dung": 0
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: phe, phê",
+   "chu": "phe · phê"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: pho, phó, phô",
+   "chu": "pho · phó · phô"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: phố, phở, phi",
+   "chu": "phố · phở · phi"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: phở bò",
+   "hinh": "🍜",
+   "chu": "phở bò"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: cà phê",
+   "hinh": "☕",
+   "chu": "cà phê"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: phá cỗ",
+   "hinh": "🎑",
+   "chu": "phá cỗ"
   },
   {
    "kieu": "ghep",
@@ -65,16 +59,37 @@
    "cap": [
     [
      "🍜",
-     "phở"
+     "phở bò"
     ],
     [
-     "⛴️",
-     "phà"
+     "☕",
+     "cà phê"
     ],
     [
-     "🏙️",
-     "phố"
+     "🎑",
+     "phá cỗ"
     ]
+   ]
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Bố cho bé và bà đi ra phố",
+   "hinh": "👨‍👩‍👧",
+   "chu": "Bố cho bé và bà đi ra phố."
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Ở phố có phở bò, cà phê và sở thú",
+   "hinh": "🍜",
+   "chu": "Ở phố có phở bò, cà phê và sở thú."
+  },
+  {
+   "kieu": "xep",
+   "loi": "Con xếp thành câu nhé: Ở phố có phở bò",
+   "thuTu": [
+    "Ở phố",
+    "có",
+    "phở bò"
    ]
   }
  ]

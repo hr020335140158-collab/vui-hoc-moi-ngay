@@ -2,80 +2,55 @@
  "ngay": "tv-02",
  "nguon": "padlet",
  "tieuDe": "Chữ t",
- "hinh": "👂",
- "tomTat": "Tiếng Việt: chữ t. Đọc âm, đọc tiếng có dấu, ghép hình với từ tai, tỏi, ti vi.",
+ "hinh": "🔤",
+ "tomTat": "Tiếng Việt: chữ t. Đủ phần luyện đọc tiếng, từ ngữ theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: t, tai",
-   "noi": "tai",
-   "doc": "Con đọc theo nhé: tờ. tai",
-   "hinh": "👂",
-   "chu": "t"
+   "loi": "Con đọc theo nhé: ti, tì, tí",
+   "chu": "ti · tì · tí"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: tờ. tờ",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: tì. tì",
    "the": [
-    "t",
-    "l",
-    "i"
-   ],
-   "dung": 0
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: tì, tí, tị",
-   "chu": "tì · tí · tị"
-  },
-  {
-   "kieu": "chon",
-   "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: tí. tí",
-   "the": [
+    "ti",
     "tì",
-    "tí",
-    "tị"
+    "tí"
    ],
    "dung": 1
   },
   {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: tỉ, tĩ, tị",
+   "chu": "tỉ · tĩ · tị"
+  },
+  {
    "kieu": "chon",
-   "loi": "Hình nào có âm tờ?",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: tỉ. tỉ",
    "the": [
-    {
-     "hinh": "👂",
-     "chu": "tai"
-    },
-    {
-     "hinh": "🐟",
-     "chu": "cá"
-    },
-    {
-     "hinh": "🐐",
-     "chu": "dê"
-    }
+    "tỉ",
+    "tĩ",
+    "tị"
    ],
    "dung": 0
   },
   {
-   "kieu": "ghep",
-   "loi": "Con ghép hình với chữ đúng nhé",
-   "cap": [
-    [
-     "👂",
-     "tai"
-    ],
-    [
-     "🧄",
-     "tỏi"
-    ],
-    [
-     "📺",
-     "ti vi"
-    ]
-   ]
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: tỉ ti, ti tỉ",
+   "chu": "tỉ ti · ti tỉ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: tí tị, tí ti",
+   "chu": "tí tị · tí ti"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: tì ti",
+   "chu": "tì ti"
   }
  ]
 }

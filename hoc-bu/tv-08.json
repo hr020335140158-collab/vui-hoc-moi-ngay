@@ -2,75 +2,89 @@
  "ngay": "tv-08",
  "nguon": "padlet",
  "tieuDe": "Chữ x",
- "hinh": "🚗",
- "tomTat": "Tiếng Việt: chữ x. Đọc âm, đọc tiếng có dấu, ghép hình với từ xe, xô.",
+ "hinh": "🎟️",
+ "tomTat": "Tiếng Việt: chữ x. Đủ phần luyện đọc tiếng, từ ngữ, câu theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: x, xe",
-   "noi": "xe",
-   "doc": "Con đọc theo nhé: xờ. xe",
-   "hinh": "🚗",
-   "chu": "x"
+   "loi": "Con đọc theo nhé: xo, xò, xó",
+   "chu": "xo · xò · xó"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: xờ. xờ",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: xò. xò",
    "the": [
-    "x",
-    "c",
-    "v"
-   ],
-   "dung": 0
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: xò, xó, xọ",
-   "chu": "xò · xó · xọ"
-  },
-  {
-   "kieu": "chon",
-   "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: xó. xó",
-   "the": [
+    "xo",
     "xò",
-    "xó",
-    "xọ"
+    "xó"
    ],
    "dung": 1
   },
   {
-   "kieu": "chon",
-   "loi": "Hình nào có âm xờ?",
-   "the": [
-    {
-     "hinh": "🚗",
-     "chu": "xe"
-    },
-    {
-     "hinh": "🐓",
-     "chu": "gà"
-    },
-    {
-     "hinh": "🍃",
-     "chu": "lá"
-    }
-   ],
-   "dung": 0
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: xỏ, xọ",
+   "chu": "xỏ · xọ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: xô, xồ, xổ",
+   "chu": "xô · xồ · xổ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: xộ",
+   "chu": "xộ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: xứ sở",
+   "hinh": "🏞️",
+   "chu": "xứ sở"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: xù xì",
+   "chu": "xù xì"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: xổ số",
+   "hinh": "🎟️",
+   "chu": "xổ số"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: xử sự",
+   "chu": "xử sự"
   },
   {
    "kieu": "ghep",
    "loi": "Con ghép hình với chữ đúng nhé",
    "cap": [
     [
-     "🚗",
-     "xe"
+     "🏞️",
+     "xứ sở"
     ],
     [
-     "🪣",
-     "xô"
+     "🎟️",
+     "xổ số"
     ]
+   ]
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Củ từ vỏ xù xì",
+   "hinh": "🍠",
+   "chu": "Củ từ vỏ xù xì."
+  },
+  {
+   "kieu": "xep",
+   "loi": "Con xếp thành câu nhé: Củ từ vỏ xù xì",
+   "thuTu": [
+    "Củ từ",
+    "vỏ",
+    "xù xì"
    ]
   }
  ]

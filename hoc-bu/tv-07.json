@@ -2,79 +2,89 @@
  "ngay": "tv-07",
  "nguon": "padlet",
  "tieuDe": "Chữ c",
- "hinh": "🦀",
- "tomTat": "Tiếng Việt: chữ c. Đọc âm, đọc tiếng có dấu, ghép hình với từ cá, cua, cú.",
+ "hinh": "🍠",
+ "tomTat": "Tiếng Việt: chữ c. Đủ phần luyện đọc tiếng, từ ngữ, câu theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: c, cá",
-   "noi": "cá",
-   "doc": "Con đọc theo nhé: cờ. cá",
-   "hinh": "🐟",
-   "chu": "c"
+   "loi": "Con đọc theo nhé: co, cò, có",
+   "chu": "co · cò · có"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: cờ. cờ",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: cò. cò",
    "the": [
-    "c",
-    "x",
-    "n"
-   ],
-   "dung": 0
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: cò, có, cọ",
-   "chu": "cò · có · cọ"
-  },
-  {
-   "kieu": "chon",
-   "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: có. có",
-   "the": [
+    "co",
     "cò",
-    "có",
-    "cọ"
+    "có"
    ],
    "dung": 1
   },
   {
-   "kieu": "chon",
-   "loi": "Hình nào có âm cờ?",
-   "the": [
-    {
-     "hinh": "🦀",
-     "chu": "cua"
-    },
-    {
-     "hinh": "🐘",
-     "chu": "voi"
-    },
-    {
-     "hinh": "🏠",
-     "chu": "nhà"
-    }
-   ],
-   "dung": 0
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: cỏ, cọ",
+   "chu": "cỏ · cọ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: cô, cồ, cố",
+   "chu": "cô · cồ · cố"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: cổ, cỗ, cộ",
+   "chu": "cổ · cỗ · cộ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: cô trò",
+   "hinh": "👩‍🏫",
+   "chu": "cô trò"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: cổ cò",
+   "hinh": "🦢",
+   "chu": "cổ cò"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: củ từ",
+   "hinh": "🍠",
+   "chu": "củ từ"
   },
   {
    "kieu": "ghep",
    "loi": "Con ghép hình với chữ đúng nhé",
    "cap": [
     [
-     "🐟",
-     "cá"
+     "👩‍🏫",
+     "cô trò"
     ],
     [
-     "🦀",
-     "cua"
+     "🦢",
+     "cổ cò"
     ],
     [
-     "🦉",
-     "cú"
+     "🍠",
+     "củ từ"
     ]
+   ]
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Cô Tú có củ từ",
+   "hinh": "🍠",
+   "chu": "Cô Tú có củ từ."
+  },
+  {
+   "kieu": "xep",
+   "loi": "Con xếp thành câu nhé: Cô Tú có củ từ",
+   "thuTu": [
+    "Cô Tú",
+    "có",
+    "củ từ"
    ]
   }
  ]

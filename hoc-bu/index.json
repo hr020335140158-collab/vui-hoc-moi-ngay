@@ -5,29 +5,9 @@
   "hinh": "🐝"
  },
  {
-  "ngay": "ta-02",
-  "tieuDe": "Ở trường",
-  "hinh": "📖"
- },
- {
-  "ngay": "ta-03",
-  "tieuDe": "Đường đến trường",
-  "hinh": "🚌"
- },
- {
   "ngay": "ta-04",
   "tieuDe": "Chữ S",
   "hinh": "🦭"
- },
- {
-  "ngay": "ta-05",
-  "tieuDe": "Đi chợ",
-  "hinh": "🍌"
- },
- {
-  "ngay": "ta-06",
-  "tieuDe": "Chữ Z",
-  "hinh": "🦓"
  },
  {
   "ngay": "ta-07",
@@ -37,12 +17,7 @@
  {
   "ngay": "ta-08",
   "tieuDe": "Chữ N",
-  "hinh": "👃"
- },
- {
-  "ngay": "ta-09",
-  "tieuDe": "Hổ con",
-  "hinh": "🐯"
+  "hinh": "🥜"
  },
  {
   "ngay": "ta-10",
@@ -75,109 +50,54 @@
   "hinh": "🥚"
  },
  {
-  "ngay": "ta-16",
-  "tieuDe": "Mùi hương",
-  "hinh": "👃"
- },
- {
-  "ngay": "ta-17",
-  "tieuDe": "Năm giác quan",
-  "hinh": "👀"
- },
- {
   "ngay": "tv-01",
   "tieuDe": "Chữ i",
-  "hinh": "🐒"
+  "hinh": "✏️"
  },
  {
   "ngay": "tv-02",
   "tieuDe": "Chữ t",
-  "hinh": "👂"
+  "hinh": "🔤"
  },
  {
   "ngay": "tv-03",
   "tieuDe": "Chữ v",
-  "hinh": "🐘"
+  "hinh": "📺"
  },
  {
   "ngay": "tv-04",
   "tieuDe": "Chữ tr",
-  "hinh": "🎋"
+  "hinh": "🌌"
  },
  {
   "ngay": "tv-05",
   "tieuDe": "Chữ s",
-  "hinh": "🐺"
+  "hinh": "🦁"
  },
  {
   "ngay": "tv-06",
   "tieuDe": "Chữ o, ô, ơ",
-  "hinh": "🐅"
+  "hinh": "🐚"
  },
  {
   "ngay": "tv-07",
   "tieuDe": "Chữ c",
-  "hinh": "🦀"
+  "hinh": "🍠"
  },
  {
   "ngay": "tv-08",
   "tieuDe": "Chữ x",
-  "hinh": "🚗"
+  "hinh": "🎟️"
  },
  {
   "ngay": "tv-09",
   "tieuDe": "Chữ e, ê",
-  "hinh": "🐐"
+  "hinh": "🚗"
  },
  {
   "ngay": "tv-10",
   "tieuDe": "Chữ a, ă, â",
-  "hinh": "🐓"
- },
- {
-  "ngay": "tv-11",
-  "tieuDe": "Chữ d",
-  "hinh": "🐐"
- },
- {
-  "ngay": "tv-12",
-  "tieuDe": "Chữ đ",
-  "hinh": "🍽️"
- },
- {
-  "ngay": "tv-13",
-  "tieuDe": "Chữ l",
-  "hinh": "🍐"
- },
- {
-  "ngay": "tv-14",
-  "tieuDe": "Chữ b, h",
-  "hinh": "🐅"
- },
- {
-  "ngay": "tv-15",
-  "tieuDe": "Chữ k, y",
-  "hinh": "🦎"
- },
- {
-  "ngay": "tv-16",
-  "tieuDe": "Chữ g, gh",
-  "hinh": "🪑"
- },
- {
-  "ngay": "tv-17",
-  "tieuDe": "Chữ gi",
-  "hinh": "🧺"
- },
- {
-  "ngay": "tv-18",
-  "tieuDe": "Chữ ng, ngh",
-  "hinh": "🌽"
- },
- {
-  "ngay": "tv-19",
-  "tieuDe": "Chữ th",
-  "hinh": "🐇"
+  "hinh": "🚤"
  },
  {
   "ngay": "tv-20",
@@ -187,36 +107,11 @@
  {
   "ngay": "tv-21",
   "tieuDe": "Chữ ch",
-  "hinh": "🐶"
+  "hinh": "🐩"
  },
  {
   "ngay": "tv-22",
   "tieuDe": "Chữ ph",
-  "hinh": "⛴️"
- },
- {
-  "ngay": "tv-23",
-  "tieuDe": "Chữ kh",
-  "hinh": "🐒"
- },
- {
-  "ngay": "tv-24",
-  "tieuDe": "Vần ia",
-  "hinh": "🥄"
- },
- {
-  "ngay": "tv-25",
-  "tieuDe": "Vần ua, ưa",
-  "hinh": "🐎"
- },
- {
-  "ngay": "tv-26",
-  "tieuDe": "Ôn tập số 1",
-  "hinh": "🐘"
- },
- {
-  "ngay": "tv-27",
-  "tieuDe": "Ôn tập số 2",
-  "hinh": "🐒"
+  "hinh": "🍜"
  }
 ]

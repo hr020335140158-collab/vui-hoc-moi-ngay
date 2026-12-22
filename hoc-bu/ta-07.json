@@ -3,45 +3,43 @@
  "nguon": "padlet",
  "tieuDe": "Thời tiết",
  "hinh": "☀️",
- "tomTat": "Tiếng Anh: sunny, raining, snowing, cloudy. Từ lấy theo tài liệu cô đăng.",
+ "tomTat": "Tiếng Anh: Dự án Weather around us: trời thế nào, mặc gì, làm được gì, theo tranh cô gửi.",
  "bai": [
   {
    "kieu": "doctheo",
    "loi": "Listen and say.",
    "hinh": "☀️",
-   "chu": "sunny",
-   "en": "sunny"
+   "chu": "It is sunny.",
+   "am": "/ɪt ɪz ˈsʌni/",
+   "viet": "Trời nắng.",
+   "en": "It is sunny."
   },
   {
    "kieu": "doctheo",
    "loi": "Listen and say.",
    "hinh": "🌧️",
-   "chu": "raining",
-   "en": "raining"
-  },
-  {
-   "kieu": "chon",
-   "loi": "Listen and choose the picture.",
-   "en": "sunny",
-   "the": [
-    {
-     "hinh": "☀️"
-    },
-    {
-     "hinh": "🌧️"
-    },
-    {
-     "hinh": "❄️"
-    }
-   ],
-   "dung": 0
+   "chu": "It is raining.",
+   "am": "/ɪt ɪz ˈreɪnɪŋ/",
+   "viet": "Trời đang mưa.",
+   "en": "It is raining."
   },
   {
    "kieu": "doctheo",
    "loi": "Listen and say.",
    "hinh": "❄️",
-   "chu": "snowing",
-   "en": "snowing"
+   "chu": "It is snowing.",
+   "am": "/ɪt ɪz ˈsnoʊɪŋ/",
+   "viet": "Tuyết đang rơi.",
+   "en": "It is snowing."
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "☁️",
+   "chu": "It is cloudy.",
+   "am": "/ɪt ɪz ˈklaʊdi/",
+   "viet": "Trời nhiều mây.",
+   "en": "It is cloudy."
   },
   {
    "kieu": "chon",
@@ -49,23 +47,25 @@
    "en": "raining",
    "the": [
     {
-     "hinh": "🌧️"
+     "hinh": "🌧️",
+     "chu": "raining",
+     "am": "/ˈreɪnɪŋ/",
+     "viet": "trời mưa"
     },
     {
-     "hinh": "☀️"
+     "hinh": "☀️",
+     "chu": "sunny",
+     "am": "/ˈsʌni/",
+     "viet": "trời nắng"
     },
     {
-     "hinh": "❄️"
+     "hinh": "☁️",
+     "chu": "cloudy",
+     "am": "/ˈklaʊdi/",
+     "viet": "nhiều mây"
     }
    ],
    "dung": 0
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Listen and say.",
-   "hinh": "☁️",
-   "chu": "cloudy",
-   "en": "cloudy"
   },
   {
    "kieu": "chon",
@@ -73,13 +73,66 @@
    "en": "snowing",
    "the": [
     {
-     "hinh": "❄️"
+     "hinh": "❄️",
+     "chu": "snowing",
+     "am": "/ˈsnoʊɪŋ/",
+     "viet": "tuyết rơi"
     },
     {
-     "hinh": "☀️"
+     "hinh": "☁️",
+     "chu": "cloudy",
+     "am": "/ˈklaʊdi/",
+     "viet": "nhiều mây"
     },
     {
-     "hinh": "🌧️"
+     "hinh": "☀️",
+     "chu": "sunny",
+     "am": "/ˈsʌni/",
+     "viet": "trời nắng"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "👕",
+   "chu": "T-shirt",
+   "am": "/ˈtiˌʃɝt/",
+   "viet": "áo phông",
+   "en": "T-shirt"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "☂️",
+   "chu": "umbrella",
+   "am": "/ʌmˈbrɛlə/",
+   "viet": "cái ô",
+   "en": "umbrella"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Listen and choose the picture.",
+   "en": "sunglasses",
+   "the": [
+    {
+     "hinh": "🕶️",
+     "chu": "sunglasses",
+     "am": "/ˈsʌnˌɡlæsɪz/",
+     "viet": "kính râm"
+    },
+    {
+     "hinh": "👢",
+     "chu": "boots",
+     "am": "/buts/",
+     "viet": "đôi ủng"
+    },
+    {
+     "hinh": "🩳",
+     "chu": "shorts",
+     "am": "/ʃɔrts/",
+     "viet": "quần đùi"
     }
    ],
    "dung": 0
@@ -87,26 +140,72 @@
   {
    "kieu": "chon",
    "loi": "Listen and choose the picture.",
-   "en": "cloudy",
+   "en": "gloves",
    "the": [
     {
-     "hinh": "☁️"
+     "hinh": "🧤",
+     "chu": "gloves",
+     "am": "/ɡlʌvz/",
+     "viet": "găng tay"
     },
     {
-     "hinh": "☀️"
+     "hinh": "🧣",
+     "chu": "scarf",
+     "am": "/skɑrf/",
+     "viet": "khăn quàng"
     },
     {
-     "hinh": "🌧️"
+     "hinh": "👕",
+     "chu": "T-shirt",
+     "am": "/ˈtiˌʃɝt/",
+     "viet": "áo phông"
     }
    ],
    "dung": 0
   },
   {
    "kieu": "doctheo",
-   "loi": "Listen and say the sentence.",
-   "hinh": "☀️",
-   "chu": "It is sunny.",
-   "en": "It is sunny."
+   "loi": "Listen and say.",
+   "hinh": "🚲",
+   "chu": "ride a bike",
+   "am": "/raɪd ə baɪk/",
+   "viet": "đi xe đạp",
+   "en": "ride a bike"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "🪁",
+   "chu": "fly a kite",
+   "am": "/flaɪ ə kaɪt/",
+   "viet": "thả diều",
+   "en": "fly a kite"
+  },
+  {
+   "kieu": "chon",
+   "loi": "Listen and choose the picture.",
+   "en": "make a snowman",
+   "the": [
+    {
+     "hinh": "⛄",
+     "chu": "make a snowman",
+     "am": "/meɪk ə ˈsnoʊˌmæn/",
+     "viet": "đắp người tuyết"
+    },
+    {
+     "hinh": "🪁",
+     "chu": "fly a kite",
+     "am": "/flaɪ ə kaɪt/",
+     "viet": "thả diều"
+    },
+    {
+     "hinh": "🚲",
+     "chu": "ride a bike",
+     "am": "/raɪd ə baɪk/",
+     "viet": "đi xe đạp"
+    }
+   ],
+   "dung": 0
   }
  ]
 }

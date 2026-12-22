@@ -74,7 +74,7 @@ h1{font-size:30px;font-weight:800;line-height:1.25;text-wrap:balance}
 .the .hinh + .chu{font-size:24px}
 .luoi{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .luoi .the{min-height:132px}
-.luoi.ba{grid-template-columns:repeat(3,1fr);gap:12px}
+.luoi.ba{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .the.dung{border-color:var(--la);background:var(--la-nen);--bong:var(--la-dam)}
 .the.mau0{border-color:#2E6FB7;background:#B5D8FF;--bong:#2E6FB7} .the.mau1{border-color:#B07800;background:#FFE08A;--bong:#B07800}
 .the.mau2{border-color:#7B3FC4;background:#E0C8FF;--bong:#7B3FC4} .the.mau3{border-color:#C2387A;background:#FFC4DD;--bong:#C2387A}
@@ -87,8 +87,14 @@ h1{font-size:30px;font-weight:800;line-height:1.25;text-wrap:balance}
 .lon{background:var(--giay);border-radius:32px;padding:22px;text-align:center}
 .lon .hinh{font-size:clamp(96px,32vw,170px);line-height:1.15}
 .lon .chu{font-size:clamp(44px,14vw,76px);font-weight:800;line-height:1.3}
+.lon .chu.dai{font-size:clamp(30px,9vw,48px)}
+.am,.viet{display:block;line-height:1.3} .am{font-family:"Segoe UI",Roboto,"Noto Sans",sans-serif;font-size:14px;color:var(--nhat)} .viet{font-size:15px;font-weight:600;color:var(--muc)}
+.lon .am{font-size:22px} .lon .viet{font-size:24px}
+.the .chu:has(+ .am){font-size:19px!important;line-height:1.3;overflow-wrap:anywhere}
 .lon.nho{padding:12px}
 .lon.nho .hinh{font-size:clamp(76px,24vw,120px)}
+.lon.nho.gon .hinh{font-size:60px} .lon .hinh.doi{font-size:clamp(64px,20vw,110px)} .the .hinh.doi{font-size:34px;line-height:2}
+.the .chu.hep:has(+ .am){font-size:15px!important;line-height:1.65} .the .am{font-size:12.5px} .the:has(.am){padding-left:4px;padding-right:4px}
 .cap .the .chu.dai,.the .chu.dai{font-size:clamp(26px,8vw,40px)}
 .mic{--bong:#AD3516;align-self:center;background:var(--cam);color:#fff;border-radius:99px;min-height:84px;padding:12px 34px 12px 24px;
   display:flex;align-items:center;gap:12px;font-size:22px;font-weight:800;box-shadow:0 6px 0 var(--bong)}

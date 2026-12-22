@@ -3,13 +3,15 @@
  "nguon": "padlet",
  "tieuDe": "Chữ A",
  "hinh": "🍎",
- "tomTat": "Tiếng Anh: apple, cap, pan, bag. Từ lấy theo tài liệu cô đăng.",
+ "tomTat": "Tiếng Anh: 5 từ có âm a trong ảnh cô gửi: nhìn và nói, đánh vần từ như cô yêu cầu.",
  "bai": [
   {
    "kieu": "doctheo",
    "loi": "This is the letter A. Listen and say.",
    "hinh": "🍎",
-   "chu": "A a",
+   "chu": "Aa apple",
+   "am": "/ˈæpəl/",
+   "viet": "quả táo",
    "en": "apple"
   },
   {
@@ -17,6 +19,8 @@
    "loi": "Listen and say.",
    "hinh": "🧢",
    "chu": "cap",
+   "am": "/kæp/",
+   "viet": "mũ lưỡi trai",
    "en": "cap"
   },
   {
@@ -24,51 +28,108 @@
    "loi": "Listen and say.",
    "hinh": "🍳",
    "chu": "pan",
+   "am": "/pæn/",
+   "viet": "cái chảo",
    "en": "pan"
   },
   {
-   "kieu": "chon",
-   "loi": "Listen and choose the picture.",
-   "en": "apple",
-   "the": [
-    {
-     "hinh": "🍎"
-    },
-    {
-     "hinh": "🧢"
-    },
-    {
-     "hinh": "🍳"
-    }
-   ],
-   "dung": 0
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "👜",
+   "chu": "bag",
+   "am": "/bæɡ/",
+   "viet": "cái túi",
+   "en": "bag"
   },
   {
-   "kieu": "chon",
-   "loi": "Listen and choose the picture.",
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "💡",
+   "chu": "lamp",
+   "am": "/læmp/",
+   "viet": "cái đèn",
+   "en": "lamp"
+  },
+  {
+   "kieu": "xep",
+   "loi": "Listen and spell the word.",
+   "hinh": "🧢",
+   "chu": "cap",
+   "am": "/kæp/",
+   "viet": "mũ lưỡi trai",
    "en": "cap",
-   "the": [
-    {
-     "hinh": "🧢"
-    },
-    {
-     "hinh": "🍎"
-    },
-    {
-     "hinh": "🍳"
-    }
-   ],
-   "dung": 0
+   "thuTu": [
+    "c",
+    "a",
+    "p"
+   ]
+  },
+  {
+   "kieu": "xep",
+   "loi": "Listen and spell the word.",
+   "hinh": "🍳",
+   "chu": "pan",
+   "am": "/pæn/",
+   "viet": "cái chảo",
+   "en": "pan",
+   "thuTu": [
+    "p",
+    "a",
+    "n"
+   ]
+  },
+  {
+   "kieu": "xep",
+   "loi": "Listen and spell the word.",
+   "hinh": "👜",
+   "chu": "bag",
+   "am": "/bæɡ/",
+   "viet": "cái túi",
+   "en": "bag",
+   "thuTu": [
+    "b",
+    "a",
+    "g"
+   ]
+  },
+  {
+   "kieu": "xep",
+   "loi": "Listen and spell the word.",
+   "hinh": "💡",
+   "chu": "lamp",
+   "am": "/læmp/",
+   "viet": "cái đèn",
+   "en": "lamp",
+   "thuTu": [
+    "l",
+    "a",
+    "m",
+    "p"
+   ]
   },
   {
    "kieu": "chon",
-   "loi": "Listen. Which letter does it start with?",
-   "hinh": "🍎",
+   "loi": "Listen and choose the picture.",
    "en": "apple",
    "the": [
-    "a",
-    "s",
-    "g"
+    {
+     "hinh": "🍎",
+     "chu": "apple",
+     "am": "/ˈæpəl/",
+     "viet": "quả táo"
+    },
+    {
+     "hinh": "👜",
+     "chu": "bag",
+     "am": "/bæɡ/",
+     "viet": "cái túi"
+    },
+    {
+     "hinh": "🧢",
+     "chu": "cap",
+     "am": "/kæp/",
+     "viet": "mũ lưỡi trai"
+    }
    ],
    "dung": 0
   },
@@ -78,13 +139,22 @@
    "en": "pan",
    "the": [
     {
-     "hinh": "🍳"
+     "hinh": "🍳",
+     "chu": "pan",
+     "am": "/pæn/",
+     "viet": "cái chảo"
     },
     {
-     "hinh": "🍎"
+     "hinh": "💡",
+     "chu": "lamp",
+     "am": "/læmp/",
+     "viet": "cái đèn"
     },
     {
-     "hinh": "🧢"
+     "hinh": "🍎",
+     "chu": "apple",
+     "am": "/ˈæpəl/",
+     "viet": "quả táo"
     }
    ],
    "dung": 0

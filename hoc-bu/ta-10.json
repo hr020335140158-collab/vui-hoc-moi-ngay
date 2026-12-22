@@ -3,28 +3,26 @@
  "nguon": "padlet",
  "tieuDe": "Chữ F",
  "hinh": "🐟",
- "tomTat": "Tiếng Anh: fish, frog, fox, flower. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "tomTat": "Tiếng Anh: Chữ F, âm /f/ với hình con cá (fish) cô gửi; hình để chọn lấy thêm từ các bài đã học.",
  "bai": [
   {
    "kieu": "doctheo",
    "loi": "This is the letter F. Listen and say.",
    "hinh": "🐟",
-   "chu": "F f",
+   "chu": "Ff fish",
+   "am": "/fɪʃ/",
+   "viet": "con cá",
    "en": "fish"
   },
   {
-   "kieu": "doctheo",
-   "loi": "Listen and say.",
-   "hinh": "🐸",
-   "chu": "frog",
-   "en": "frog"
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Listen and say.",
-   "hinh": "🦊",
-   "chu": "fox",
-   "en": "fox"
+   "kieu": "chon",
+   "loi": "Find the letter F.",
+   "the": [
+    "F",
+    "N",
+    "S"
+   ],
+   "dung": 0
   },
   {
    "kieu": "chon",
@@ -32,31 +30,33 @@
    "en": "fish",
    "the": [
     {
-     "hinh": "🐟"
+     "hinh": "🐟",
+     "chu": "fish",
+     "am": "/fɪʃ/",
+     "viet": "con cá"
     },
     {
-     "hinh": "🐸"
+     "hinh": "🦭",
+     "chu": "seal",
+     "am": "/sil/",
+     "viet": "hải cẩu"
     },
     {
-     "hinh": "🦊"
+     "hinh": "🐦",
+     "chu": "bird",
+     "am": "/bɝd/",
+     "viet": "con chim"
     }
    ],
    "dung": 0
   },
   {
    "kieu": "chon",
-   "loi": "Listen and choose the picture.",
-   "en": "frog",
+   "loi": "Find the letter f.",
    "the": [
-    {
-     "hinh": "🐸"
-    },
-    {
-     "hinh": "🐟"
-    },
-    {
-     "hinh": "🦊"
-    }
+    "f",
+    "n",
+    "s"
    ],
    "dung": 0
   },
@@ -64,28 +64,14 @@
    "kieu": "chon",
    "loi": "Listen. Which letter does it start with?",
    "hinh": "🐟",
+   "chu": "fish",
+   "am": "/fɪʃ/",
+   "viet": "con cá",
    "en": "fish",
    "the": [
     "f",
     "s",
-    "m"
-   ],
-   "dung": 0
-  },
-  {
-   "kieu": "chon",
-   "loi": "Listen and choose the picture.",
-   "en": "fox",
-   "the": [
-    {
-     "hinh": "🦊"
-    },
-    {
-     "hinh": "🐟"
-    },
-    {
-     "hinh": "🐸"
-    }
+    "b"
    ],
    "dung": 0
   }

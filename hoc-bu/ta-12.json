@@ -3,27 +3,51 @@
  "nguon": "padlet",
  "tieuDe": "Chữ G",
  "hinh": "🐐",
- "tomTat": "Tiếng Anh: goat, girl, grass, kangaroo. Từ lấy theo tài liệu cô đăng.",
+ "tomTat": "Tiếng Anh: 5 từ có âm g trong ảnh cô gửi.",
  "bai": [
   {
    "kieu": "doctheo",
    "loi": "This is the letter G. Listen and say.",
-   "hinh": "🐐",
-   "chu": "G g",
-   "en": "goat"
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Listen and say.",
    "hinh": "👧",
-   "chu": "girl",
+   "chu": "Gg girl",
+   "am": "/ɡɝl/",
+   "viet": "bé gái",
    "en": "girl"
   },
   {
    "kieu": "doctheo",
    "loi": "Listen and say.",
-   "hinh": "🌿",
+   "hinh": "🐐",
+   "chu": "goat",
+   "am": "/ɡoʊt/",
+   "viet": "con dê",
+   "en": "goat"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "🦘",
+   "chu": "kangaroo",
+   "am": "/ˌkæŋɡəˈru/",
+   "viet": "chuột túi",
+   "en": "kangaroo"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "🥚",
+   "chu": "egg",
+   "am": "/ɛɡ/",
+   "viet": "quả trứng",
+   "en": "egg"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "🌱",
    "chu": "grass",
+   "am": "/ɡræs/",
+   "viet": "cỏ",
    "en": "grass"
   },
   {
@@ -32,13 +56,22 @@
    "en": "goat",
    "the": [
     {
-     "hinh": "🐐"
+     "hinh": "🐐",
+     "chu": "goat",
+     "am": "/ɡoʊt/",
+     "viet": "con dê"
     },
     {
-     "hinh": "👧"
+     "hinh": "👧",
+     "chu": "girl",
+     "am": "/ɡɝl/",
+     "viet": "bé gái"
     },
     {
-     "hinh": "🌿"
+     "hinh": "🥚",
+     "chu": "egg",
+     "am": "/ɛɡ/",
+     "viet": "quả trứng"
     }
    ],
    "dung": 0
@@ -46,29 +79,52 @@
   {
    "kieu": "chon",
    "loi": "Listen and choose the picture.",
-   "en": "girl",
+   "en": "kangaroo",
    "the": [
     {
-     "hinh": "👧"
+     "hinh": "🦘",
+     "chu": "kangaroo",
+     "am": "/ˌkæŋɡəˈru/",
+     "viet": "chuột túi"
     },
     {
-     "hinh": "🐐"
+     "hinh": "🐐",
+     "chu": "goat",
+     "am": "/ɡoʊt/",
+     "viet": "con dê"
     },
     {
-     "hinh": "🌿"
+     "hinh": "🌱",
+     "chu": "grass",
+     "am": "/ɡræs/",
+     "viet": "cỏ"
     }
    ],
    "dung": 0
   },
   {
    "kieu": "chon",
-   "loi": "Listen. Which letter does it start with?",
-   "hinh": "🐐",
-   "en": "goat",
+   "loi": "Listen and choose the picture.",
+   "en": "egg",
    "the": [
-    "g",
-    "s",
-    "m"
+    {
+     "hinh": "🥚",
+     "chu": "egg",
+     "am": "/ɛɡ/",
+     "viet": "quả trứng"
+    },
+    {
+     "hinh": "🌱",
+     "chu": "grass",
+     "am": "/ɡræs/",
+     "viet": "cỏ"
+    },
+    {
+     "hinh": "👧",
+     "chu": "girl",
+     "am": "/ɡɝl/",
+     "viet": "bé gái"
+    }
    ],
    "dung": 0
   },
@@ -78,14 +134,38 @@
    "en": "grass",
    "the": [
     {
-     "hinh": "🌿"
+     "hinh": "🌱",
+     "chu": "grass",
+     "am": "/ɡræs/",
+     "viet": "cỏ"
     },
     {
-     "hinh": "🐐"
+     "hinh": "🦘",
+     "chu": "kangaroo",
+     "am": "/ˌkæŋɡəˈru/",
+     "viet": "chuột túi"
     },
     {
-     "hinh": "👧"
+     "hinh": "🐐",
+     "chu": "goat",
+     "am": "/ɡoʊt/",
+     "viet": "con dê"
     }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Listen. Which letter does it start with?",
+   "hinh": "🐐",
+   "chu": "goat",
+   "am": "/ɡoʊt/",
+   "viet": "con dê",
+   "en": "goat",
+   "the": [
+    "g",
+    "b",
+    "n"
    ],
    "dung": 0
   }

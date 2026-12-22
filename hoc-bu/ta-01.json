@@ -3,42 +3,84 @@
  "nguon": "padlet",
  "tieuDe": "Chữ B",
  "hinh": "🐝",
- "tomTat": "Tiếng Anh: bee, banana, bear, bus. Từ lấy theo tài liệu cô đăng.",
+ "tomTat": "Tiếng Anh: Từ bắt đầu bằng B trong ảnh cô gửi (bỏ barn, button vì không có hình minh họa rõ).",
  "bai": [
   {
    "kieu": "doctheo",
    "loi": "This is the letter B. Listen and say.",
-   "hinh": "🐝",
-   "chu": "B b",
-   "en": "bee"
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Listen and say.",
    "hinh": "🍌",
-   "chu": "banana",
+   "chu": "Bb banana",
+   "am": "/bəˈnænə/",
+   "viet": "quả chuối",
    "en": "banana"
   },
   {
    "kieu": "doctheo",
    "loi": "Listen and say.",
-   "hinh": "🐻",
+   "hinh": "⚽",
+   "chu": "ball",
+   "am": "/bɔl/",
+   "viet": "quả bóng",
+   "en": "ball"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "🐝",
+   "chu": "bee",
+   "am": "/bi/",
+   "viet": "con ong",
+   "en": "bee"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "🥦",
+   "chu": "broccoli",
+   "am": "/ˈbrɑkəli/",
+   "viet": "bông cải xanh",
+   "en": "broccoli"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "🧸",
    "chu": "bear",
+   "am": "/bɛr/",
+   "viet": "con gấu",
    "en": "bear"
   },
   {
+   "kieu": "doctheo",
+   "loi": "Listen and say.",
+   "hinh": "📘",
+   "chu": "book",
+   "am": "/bʊk/",
+   "viet": "quyển sách",
+   "en": "book"
+  },
+  {
    "kieu": "chon",
    "loi": "Listen and choose the picture.",
-   "en": "bee",
+   "en": "bottle",
    "the": [
     {
-     "hinh": "🐝"
+     "hinh": "🍼",
+     "chu": "bottle",
+     "am": "/ˈbɑtəl/",
+     "viet": "cái bình"
     },
     {
-     "hinh": "🍌"
+     "hinh": "🐦",
+     "chu": "bird",
+     "am": "/bɝd/",
+     "viet": "con chim"
     },
     {
-     "hinh": "🐻"
+     "hinh": "📦",
+     "chu": "box",
+     "am": "/bɑks/",
+     "viet": "cái hộp"
     }
    ],
    "dung": 0
@@ -46,45 +88,155 @@
   {
    "kieu": "chon",
    "loi": "Listen and choose the picture.",
-   "en": "banana",
+   "en": "butterfly",
    "the": [
     {
-     "hinh": "🍌"
+     "hinh": "🦋",
+     "chu": "butterfly",
+     "am": "/ˈbʌtərˌflaɪ/",
+     "viet": "con bướm"
     },
     {
-     "hinh": "🐝"
+     "hinh": "🐝",
+     "chu": "bee",
+     "am": "/bi/",
+     "viet": "con ong"
     },
     {
-     "hinh": "🐻"
+     "hinh": "🐦",
+     "chu": "bird",
+     "am": "/bɝd/",
+     "viet": "con chim"
     }
    ],
    "dung": 0
   },
   {
    "kieu": "chon",
-   "loi": "Listen. Which letter does it start with?",
-   "hinh": "🐝",
-   "en": "bee",
+   "loi": "Listen and choose the picture.",
+   "en": "bird",
    "the": [
-    "b",
-    "s",
-    "m"
+    {
+     "hinh": "🐦",
+     "chu": "bird",
+     "am": "/bɝd/",
+     "viet": "con chim"
+    },
+    {
+     "hinh": "🧸",
+     "chu": "bear",
+     "am": "/bɛr/",
+     "viet": "con gấu"
+    },
+    {
+     "hinh": "🚌",
+     "chu": "bus",
+     "am": "/bʌs/",
+     "viet": "xe buýt"
+    }
    ],
    "dung": 0
   },
   {
    "kieu": "chon",
    "loi": "Listen and choose the picture.",
-   "en": "bear",
+   "en": "boots",
    "the": [
     {
-     "hinh": "🐻"
+     "hinh": "👢",
+     "chu": "boots",
+     "am": "/buts/",
+     "viet": "đôi ủng"
     },
     {
-     "hinh": "🐝"
+     "hinh": "🔔",
+     "chu": "bell",
+     "am": "/bɛl/",
+     "viet": "cái chuông"
     },
     {
-     "hinh": "🍌"
+     "hinh": "📘",
+     "chu": "book",
+     "am": "/bʊk/",
+     "viet": "quyển sách"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Listen and choose the picture.",
+   "en": "bus",
+   "the": [
+    {
+     "hinh": "🚌",
+     "chu": "bus",
+     "am": "/bʌs/",
+     "viet": "xe buýt"
+    },
+    {
+     "hinh": "⚽",
+     "chu": "ball",
+     "am": "/bɔl/",
+     "viet": "quả bóng"
+    },
+    {
+     "hinh": "📦",
+     "chu": "box",
+     "am": "/bɑks/",
+     "viet": "cái hộp"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Listen and choose the picture.",
+   "en": "bell",
+   "the": [
+    {
+     "hinh": "🔔",
+     "chu": "bell",
+     "am": "/bɛl/",
+     "viet": "cái chuông"
+    },
+    {
+     "hinh": "🍌",
+     "chu": "banana",
+     "am": "/bəˈnænə/",
+     "viet": "quả chuối"
+    },
+    {
+     "hinh": "👢",
+     "chu": "boots",
+     "am": "/buts/",
+     "viet": "đôi ủng"
+    }
+   ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Listen and choose the picture.",
+   "en": "box",
+   "the": [
+    {
+     "hinh": "📦",
+     "chu": "box",
+     "am": "/bɑks/",
+     "viet": "cái hộp"
+    },
+    {
+     "hinh": "🍼",
+     "chu": "bottle",
+     "am": "/ˈbɑtəl/",
+     "viet": "cái bình"
+    },
+    {
+     "hinh": "🥦",
+     "chu": "broccoli",
+     "am": "/ˈbrɑkəli/",
+     "viet": "bông cải xanh"
     }
    ],
    "dung": 0

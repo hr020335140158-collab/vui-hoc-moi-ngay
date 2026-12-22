@@ -2,79 +2,70 @@
  "ngay": "tv-05",
  "nguon": "padlet",
  "tieuDe": "Chữ s",
- "hinh": "🐺",
- "tomTat": "Tiếng Việt: chữ s. Đọc âm, đọc tiếng có dấu, ghép hình với từ sữa, sói, sò.",
+ "hinh": "🦁",
+ "tomTat": "Tiếng Việt: chữ s. Đủ phần luyện đọc tiếng, từ ngữ, câu theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: s, sữa",
-   "noi": "sữa",
-   "doc": "Con đọc theo nhé: sờ. sữa",
-   "hinh": "🥛",
-   "chu": "s"
+   "loi": "Con đọc theo nhé: su, sù, sú",
+   "chu": "su · sù · sú"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: sờ. sờ",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: sù. sù",
    "the": [
-    "s",
-    "c",
-    "v"
-   ],
-   "dung": 0
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: sù, sú, sụ",
-   "chu": "sù · sú · sụ"
-  },
-  {
-   "kieu": "chon",
-   "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: sú. sú",
-   "the": [
+    "su",
     "sù",
-    "sú",
-    "sụ"
+    "sú"
    ],
    "dung": 1
   },
   {
-   "kieu": "chon",
-   "loi": "Hình nào có âm sờ?",
-   "the": [
-    {
-     "hinh": "🐺",
-     "chu": "sói"
-    },
-    {
-     "hinh": "🐟",
-     "chu": "cá"
-    },
-    {
-     "hinh": "🍐",
-     "chu": "lê"
-    }
-   ],
-   "dung": 0
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: sủ, sũ, sụ",
+   "chu": "sủ · sũ · sụ"
   },
   {
-   "kieu": "ghep",
-   "loi": "Con ghép hình với chữ đúng nhé",
-   "cap": [
-    [
-     "🥛",
-     "sữa"
-    ],
-    [
-     "🐺",
-     "sói"
-    ],
-    [
-     "🐚",
-     "sò"
-    ]
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: sư, sừ, sứ",
+   "chu": "sư · sừ · sứ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: sử, sự",
+   "chu": "sử · sự"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: su su",
+   "chu": "su su"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: sư tử",
+   "hinh": "🦁",
+   "chu": "sư tử"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: tủ sứ",
+   "chu": "tủ sứ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Sư tử ủ rũ",
+   "hinh": "🦁",
+   "chu": "Sư tử ủ rũ."
+  },
+  {
+   "kieu": "xep",
+   "loi": "Con xếp thành câu nhé: Sư tử ủ rũ",
+   "thuTu": [
+    "Sư",
+    "tử",
+    "ủ",
+    "rũ"
    ]
   }
  ]

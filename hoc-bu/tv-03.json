@@ -2,79 +2,85 @@
  "ngay": "tv-03",
  "nguon": "padlet",
  "tieuDe": "Chữ v",
- "hinh": "🐘",
- "tomTat": "Tiếng Việt: chữ v. Đọc âm, đọc tiếng có dấu, ghép hình với từ ví, voi, vé.",
+ "hinh": "📺",
+ "tomTat": "Tiếng Việt: chữ v. Đủ phần luyện đọc tiếng, từ ngữ, câu theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: v, ví",
-   "noi": "ví",
-   "doc": "Con đọc theo nhé: vờ. ví",
-   "hinh": "👛",
-   "chu": "v"
+   "loi": "Con đọc theo nhé: vi, vì, ví",
+   "chu": "vi · vì · ví"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: vờ. vờ",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: vì. vì",
    "the": [
-    "v",
-    "u",
-    "n"
-   ],
-   "dung": 0
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: vì, ví, vị",
-   "chu": "vì · ví · vị"
-  },
-  {
-   "kieu": "chon",
-   "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: ví. ví",
-   "the": [
+    "vi",
     "vì",
-    "ví",
-    "vị"
+    "ví"
    ],
    "dung": 1
   },
   {
-   "kieu": "chon",
-   "loi": "Hình nào có âm vờ?",
-   "the": [
-    {
-     "hinh": "🐘",
-     "chu": "voi"
-    },
-    {
-     "hinh": "🐓",
-     "chu": "gà"
-    },
-    {
-     "hinh": "🍐",
-     "chu": "lê"
-    }
-   ],
-   "dung": 0
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: vỉ, vĩ, vị",
+   "chu": "vỉ · vĩ · vị"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: vu, vù, vú",
+   "chu": "vu · vù · vú"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: vũ, vụ",
+   "chu": "vũ · vụ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: ti vi",
+   "hinh": "📺",
+   "chu": "ti vi"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: vi vu",
+   "hinh": "🌬️",
+   "chu": "vi vu"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: vù vù, vu vu",
+   "hinh": "💨",
+   "chu": "vù vù · vu vu"
   },
   {
    "kieu": "ghep",
    "loi": "Con ghép hình với chữ đúng nhé",
    "cap": [
     [
-     "👛",
-     "ví"
+     "📺",
+     "ti vi"
     ],
     [
-     "🐘",
-     "voi"
-    ],
-    [
-     "🎫",
-     "vé"
+     "🌬️",
+     "vi vu"
     ]
+   ]
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Ví tí ti",
+   "hinh": "👛",
+   "chu": "Ví tí ti."
+  },
+  {
+   "kieu": "xep",
+   "loi": "Con xếp thành câu nhé: Ví tí ti",
+   "thuTu": [
+    "Ví",
+    "tí",
+    "ti"
    ]
   }
  ]

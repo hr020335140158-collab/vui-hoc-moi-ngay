@@ -2,79 +2,89 @@
  "ngay": "tv-10",
  "nguon": "padlet",
  "tieuDe": "Chữ a, ă, â",
- "hinh": "🐓",
- "tomTat": "Tiếng Việt: chữ a, ă, â. Đọc âm, đọc tiếng có dấu, ghép hình với từ gà, cá, lá.",
+ "hinh": "🚤",
+ "tomTat": "Tiếng Việt: chữ a, ă, â. Đủ phần luyện đọc tiếng, từ ngữ, câu theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: a, ă, â, gà",
-   "noi": "gà",
-   "doc": "Con đọc theo nhé: a, á, ớ. gà",
-   "hinh": "🐓",
-   "chu": "a · ă · â"
+   "loi": "Con đọc theo nhé: ca, cà, cá",
+   "chu": "ca · cà · cá"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: ớ. ớ",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: cà. cà",
    "the": [
-    "a",
-    "ă",
-    "â"
-   ],
-   "dung": 2
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: cà, cá, cạ",
-   "chu": "cà · cá · cạ"
-  },
-  {
-   "kieu": "chon",
-   "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: cá. cá",
-   "the": [
+    "ca",
     "cà",
-    "cá",
-    "cạ"
+    "cá"
    ],
    "dung": 1
   },
   {
-   "kieu": "chon",
-   "loi": "Hình nào có âm a?",
-   "the": [
-    {
-     "hinh": "🐓",
-     "chu": "gà"
-    },
-    {
-     "hinh": "🐐",
-     "chu": "dê"
-    },
-    {
-     "hinh": "🐄",
-     "chu": "bò"
-    }
-   ],
-   "dung": 0
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: mạ, má, tạ",
+   "chu": "mạ · má · tạ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: tã, vá",
+   "chu": "tã · vá"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: xa, trà",
+   "chu": "xa · trà"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: ca nô",
+   "hinh": "🚤",
+   "chu": "ca nô"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: cá rô",
+   "hinh": "🐟",
+   "chu": "cá rô"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: củ sả",
+   "hinh": "🌿",
+   "chu": "củ sả"
   },
   {
    "kieu": "ghep",
    "loi": "Con ghép hình với chữ đúng nhé",
    "cap": [
     [
-     "🐓",
-     "gà"
+     "🚤",
+     "ca nô"
     ],
     [
      "🐟",
-     "cá"
+     "cá rô"
     ],
     [
-     "🍃",
-     "lá"
+     "🌿",
+     "củ sả"
     ]
+   ]
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Cô Tú có rổ rá",
+   "hinh": "🧺",
+   "chu": "Cô Tú có rổ rá."
+  },
+  {
+   "kieu": "xep",
+   "loi": "Con xếp thành câu nhé: Cô Tú có rổ rá",
+   "thuTu": [
+    "Cô Tú",
+    "có",
+    "rổ rá"
    ]
   }
  ]

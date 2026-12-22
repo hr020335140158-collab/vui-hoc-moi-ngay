@@ -2,80 +2,62 @@
  "ngay": "tv-01",
  "nguon": "padlet",
  "tieuDe": "Chữ i",
- "hinh": "🐒",
- "tomTat": "Tiếng Việt: chữ i. Đọc âm, đọc tiếng có dấu, ghép hình với từ ví, mì, khỉ.",
+ "hinh": "✏️",
+ "tomTat": "Tiếng Việt: chữ i. Đủ phần luyện đọc tiếng theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: i, ví",
-   "noi": "ví",
-   "doc": "Con đọc theo nhé: i. ví",
-   "hinh": "👛",
-   "chu": "i"
+   "loi": "Con đọc theo nhé: i, ì, í",
+   "chu": "i · ì · í"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: i. i",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: ì. ì",
    "the": [
     "i",
-    "u",
-    "o"
+    "ì",
+    "í"
    ],
-   "dung": 0
+   "dung": 1
   },
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: ì, í, ị",
-   "chu": "ì · í · ị"
+   "loi": "Con đọc theo nhé: ỉ, ĩ, ị",
+   "chu": "ỉ · ĩ · ị"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: í. í",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: ì. ì",
    "the": [
     "ì",
     "í",
     "ị"
    ],
+   "dung": 0
+  },
+  {
+   "kieu": "chon",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: ỉ. ỉ",
+   "the": [
+    "i",
+    "ỉ",
+    "ĩ"
+   ],
    "dung": 1
   },
   {
    "kieu": "chon",
-   "loi": "Hình nào có âm i?",
+   "loi": "Con nghe rồi chọn đúng chữ nhé",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: ị. ị",
    "the": [
-    {
-     "hinh": "🐒",
-     "chu": "khỉ"
-    },
-    {
-     "hinh": "🐓",
-     "chu": "gà"
-    },
-    {
-     "hinh": "🐄",
-     "chu": "bò"
-    }
+    "í",
+    "ĩ",
+    "ị"
    ],
-   "dung": 0
-  },
-  {
-   "kieu": "ghep",
-   "loi": "Con ghép hình với chữ đúng nhé",
-   "cap": [
-    [
-     "👛",
-     "ví"
-    ],
-    [
-     "🍜",
-     "mì"
-    ],
-    [
-     "🐒",
-     "khỉ"
-    ]
-   ]
+   "dung": 2
   }
  ]
 }

@@ -2,44 +2,25 @@
  "ngay": "ta-08",
  "nguon": "padlet",
  "tieuDe": "Chữ N",
- "hinh": "👃",
- "tomTat": "Tiếng Anh: nose, nut, nine, nest. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "hinh": "🥜",
+ "tomTat": "Tiếng Anh: Thẻ chữ N với hình hạt (nut) cô gửi; hình để chọn lấy thêm từ các bài đã học.",
  "bai": [
   {
    "kieu": "doctheo",
    "loi": "This is the letter N. Listen and say.",
-   "hinh": "👃",
-   "chu": "N n",
-   "en": "nose"
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Listen and say.",
    "hinh": "🥜",
-   "chu": "nut",
+   "chu": "Nn nut",
+   "am": "/nʌt/",
+   "viet": "hạt",
    "en": "nut"
   },
   {
-   "kieu": "doctheo",
-   "loi": "Listen and say.",
-   "hinh": "9️⃣",
-   "chu": "nine",
-   "en": "nine"
-  },
-  {
    "kieu": "chon",
-   "loi": "Listen and choose the picture.",
-   "en": "nose",
+   "loi": "Find the letter N.",
    "the": [
-    {
-     "hinh": "👃"
-    },
-    {
-     "hinh": "🥜"
-    },
-    {
-     "hinh": "9️⃣"
-    }
+    "N",
+    "S",
+    "B"
    ],
    "dung": 0
   },
@@ -49,22 +30,29 @@
    "en": "nut",
    "the": [
     {
-     "hinh": "🥜"
+     "hinh": "🥜",
+     "chu": "nut",
+     "am": "/nʌt/",
+     "viet": "hạt"
     },
     {
-     "hinh": "👃"
+     "hinh": "🦭",
+     "chu": "seal",
+     "am": "/sil/",
+     "viet": "hải cẩu"
     },
     {
-     "hinh": "9️⃣"
+     "hinh": "⚽",
+     "chu": "ball",
+     "am": "/bɔl/",
+     "viet": "quả bóng"
     }
    ],
    "dung": 0
   },
   {
    "kieu": "chon",
-   "loi": "Listen. Which letter does it start with?",
-   "hinh": "👃",
-   "en": "nose",
+   "loi": "Find the letter n.",
    "the": [
     "n",
     "s",
@@ -74,18 +62,16 @@
   },
   {
    "kieu": "chon",
-   "loi": "Listen and choose the picture.",
-   "en": "nine",
+   "loi": "Listen. Which letter does it start with?",
+   "hinh": "🥜",
+   "chu": "nut",
+   "am": "/nʌt/",
+   "viet": "hạt",
+   "en": "nut",
    "the": [
-    {
-     "hinh": "9️⃣"
-    },
-    {
-     "hinh": "👃"
-    },
-    {
-     "hinh": "🥜"
-    }
+    "n",
+    "s",
+    "b"
    ],
    "dung": 0
   }

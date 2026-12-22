@@ -3,28 +3,25 @@
  "nguon": "padlet",
  "tieuDe": "Chữ S",
  "hinh": "🦭",
- "tomTat": "Tiếng Anh: seal, sun, star, snake. Từ do trợ lý chọn theo chủ đề, có thể khác từ cô dạy.",
+ "tomTat": "Tiếng Anh: Thẻ chữ S với hình hải cẩu (seal) cô gửi; hình để chọn lấy thêm từ bài chữ B đã học.",
  "bai": [
   {
    "kieu": "doctheo",
    "loi": "This is the letter S. Listen and say.",
    "hinh": "🦭",
-   "chu": "S s",
+   "chu": "Ss seal",
+   "am": "/sil/",
+   "viet": "hải cẩu",
    "en": "seal"
   },
   {
-   "kieu": "doctheo",
-   "loi": "Listen and say.",
-   "hinh": "☀️",
-   "chu": "sun",
-   "en": "sun"
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Listen and say.",
-   "hinh": "⭐",
-   "chu": "star",
-   "en": "star"
+   "kieu": "chon",
+   "loi": "Find the letter S.",
+   "the": [
+    "S",
+    "B"
+   ],
+   "dung": 0
   },
   {
    "kieu": "chon",
@@ -32,31 +29,32 @@
    "en": "seal",
    "the": [
     {
-     "hinh": "🦭"
+     "hinh": "🦭",
+     "chu": "seal",
+     "am": "/sil/",
+     "viet": "hải cẩu"
     },
     {
-     "hinh": "☀️"
+     "hinh": "🧸",
+     "chu": "bear",
+     "am": "/bɛr/",
+     "viet": "con gấu"
     },
     {
-     "hinh": "⭐"
+     "hinh": "🐝",
+     "chu": "bee",
+     "am": "/bi/",
+     "viet": "con ong"
     }
    ],
    "dung": 0
   },
   {
    "kieu": "chon",
-   "loi": "Listen and choose the picture.",
-   "en": "sun",
+   "loi": "Find the letter s.",
    "the": [
-    {
-     "hinh": "☀️"
-    },
-    {
-     "hinh": "🦭"
-    },
-    {
-     "hinh": "⭐"
-    }
+    "s",
+    "b"
    ],
    "dung": 0
   },
@@ -64,28 +62,13 @@
    "kieu": "chon",
    "loi": "Listen. Which letter does it start with?",
    "hinh": "🦭",
+   "chu": "seal",
+   "am": "/sil/",
+   "viet": "hải cẩu",
    "en": "seal",
    "the": [
     "s",
-    "b",
-    "m"
-   ],
-   "dung": 0
-  },
-  {
-   "kieu": "chon",
-   "loi": "Listen and choose the picture.",
-   "en": "star",
-   "the": [
-    {
-     "hinh": "⭐"
-    },
-    {
-     "hinh": "🦭"
-    },
-    {
-     "hinh": "☀️"
-    }
+    "b"
    ],
    "dung": 0
   }

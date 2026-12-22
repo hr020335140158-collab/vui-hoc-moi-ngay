@@ -2,79 +2,106 @@
  "ngay": "tv-21",
  "nguon": "padlet",
  "tieuDe": "Chữ ch",
- "hinh": "🐶",
- "tomTat": "Tiếng Việt: chữ ch. Đọc âm, đọc tiếng có dấu, ghép hình với từ chó, chổi, chìa.",
+ "hinh": "🐩",
+ "tomTat": "Tiếng Việt: chữ ch. Đủ phần luyện đọc tiếng, từ ngữ, câu theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: ch, chó",
-   "noi": "chó",
-   "doc": "Con đọc theo nhé: chờ. chó",
-   "hinh": "🐶",
-   "chu": "ch"
-  },
-  {
-   "kieu": "chon",
-   "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: chờ. chờ",
-   "the": [
-    "ch",
-    "c",
-    "h"
-   ],
-   "dung": 0
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: chò, chó, chọ",
-   "chu": "chò · chó · chọ"
+   "loi": "Con đọc theo nhé: cho, chó",
+   "chu": "cho · chó"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
    "doc": "Con nghe rồi chọn đúng chữ nhé: chó. chó",
    "the": [
-    "chò",
-    "chó",
-    "chọ"
+    "cho",
+    "chó"
    ],
    "dung": 1
   },
   {
-   "kieu": "chon",
-   "loi": "Hình nào có âm chờ?",
-   "the": [
-    {
-     "hinh": "🐶",
-     "chu": "chó"
-    },
-    {
-     "hinh": "🐘",
-     "chu": "voi"
-    },
-    {
-     "hinh": "🐅",
-     "chu": "hổ"
-    }
-   ],
-   "dung": 0
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: cha, chả, chà",
+   "chu": "cha · chả · chà"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: chu, chú, chữ",
+   "chu": "chu · chú · chữ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: che, chị",
+   "chu": "che · chị"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: chả cá",
+   "hinh": "🍢",
+   "chu": "chả cá"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: chì đỏ",
+   "hinh": "🖍️",
+   "chu": "chì đỏ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: chó xù",
+   "hinh": "🐩",
+   "chu": "chó xù"
   },
   {
    "kieu": "ghep",
    "loi": "Con ghép hình với chữ đúng nhé",
    "cap": [
     [
-     "🐶",
-     "chó"
+     "🍢",
+     "chả cá"
     ],
     [
-     "🧹",
-     "chổi"
+     "🖍️",
+     "chì đỏ"
     ],
     [
-     "🔑",
-     "chìa"
+     "🐩",
+     "chó xù"
     ]
+   ]
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Bà xe chỉ",
+   "hinh": "🧵",
+   "chu": "Bà xe chỉ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Bố giã giò",
+   "hinh": "🍖",
+   "chu": "Bố giã giò"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Mẹ chở bé",
+   "hinh": "🏍️",
+   "chu": "Mẹ chở bé"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: Đi nhà trẻ",
+   "hinh": "🏫",
+   "chu": "Đi nhà trẻ."
+  },
+  {
+   "kieu": "xep",
+   "loi": "Con xếp thành câu nhé: Mẹ chở bé",
+   "thuTu": [
+    "Mẹ",
+    "chở",
+    "bé"
    ]
   }
  ]

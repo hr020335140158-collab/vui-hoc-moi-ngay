@@ -2,78 +2,68 @@
  "ngay": "tv-04",
  "nguon": "padlet",
  "tieuDe": "Chữ tr",
- "hinh": "🎋",
- "tomTat": "Tiếng Việt: chữ tr. Đọc âm, đọc tiếng có dấu, ghép hình với từ tre, trà, trời.",
+ "hinh": "🌌",
+ "tomTat": "Tiếng Việt: chữ tr. Đủ phần luyện đọc tiếng, từ ngữ theo phiếu cô gửi trên Padlet.",
  "bai": [
   {
    "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: tr, tre",
-   "noi": "tre",
-   "doc": "Con đọc theo nhé: trờ. tre",
-   "hinh": "🎋",
-   "chu": "tr"
+   "loi": "Con đọc theo nhé: tri, trì, trí",
+   "chu": "tri · trì · trí"
   },
   {
    "kieu": "chon",
    "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: trờ. trờ",
+   "doc": "Con nghe rồi chọn đúng chữ nhé: trì. trì",
    "the": [
-    "tr",
-    "t",
-    "v"
-   ],
-   "dung": 0
-  },
-  {
-   "kieu": "doctheo",
-   "loi": "Con đọc theo nhé: trì, trí, trị",
-   "chu": "trì · trí · trị"
-  },
-  {
-   "kieu": "chon",
-   "loi": "Con nghe rồi chọn đúng chữ nhé",
-   "doc": "Con nghe rồi chọn đúng chữ nhé: trí. trí",
-   "the": [
+    "tri",
     "trì",
-    "trí",
-    "trị"
+    "trí"
    ],
    "dung": 1
   },
   {
-   "kieu": "chon",
-   "loi": "Hình nào có âm trờ?",
-   "the": [
-    {
-     "hinh": "🎋",
-     "chu": "tre"
-    },
-    {
-     "hinh": "🐄",
-     "chu": "bò"
-    },
-    {
-     "hinh": "🏠",
-     "chu": "nhà"
-    }
-   ],
-   "dung": 0
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: trĩ, trị",
+   "chu": "trĩ · trị"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: tru, trù, trú, trụ",
+   "chu": "tru · trù · trú · trụ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: vũ trụ",
+   "hinh": "🌌",
+   "chu": "vũ trụ"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: vị trí",
+   "hinh": "📍",
+   "chu": "vị trí"
+  },
+  {
+   "kieu": "doctheo",
+   "loi": "Con đọc theo nhé: trụ trì",
+   "hinh": "🛕",
+   "chu": "trụ trì"
   },
   {
    "kieu": "ghep",
    "loi": "Con ghép hình với chữ đúng nhé",
    "cap": [
     [
-     "🎋",
-     "tre"
+     "🌌",
+     "vũ trụ"
     ],
     [
-     "🍵",
-     "trà"
+     "📍",
+     "vị trí"
     ],
     [
-     "🌤️",
-     "trời"
+     "🛕",
+     "trụ trì"
     ]
    ]
   }
