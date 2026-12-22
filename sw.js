@@ -1,6 +1,6 @@
 // Có mạng: luôn lấy bản mới. Mất mạng: dùng bản đã lưu lần trước.
-const KHO = 'vui-hoc-v1';
-const CO_BAN = ['./', 'style.css', 'nghe.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'bai/index.json', 'hoc-bu/index.json'];
+const KHO = 'vui-hoc-v2';
+const CO_BAN = ['./', 'style.css', 'nghe.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'bai/index.json', 'hoc-bu/index.json', 'tieng/ds.json'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(KHO).then(c => c.addAll(CO_BAN)).then(() => self.skipWaiting()));
 });
@@ -12,7 +12,7 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const r = e.request;
   if (r.method !== 'GET' || !r.url.startsWith('http')) return;
-  const tieng = new URL(r.url).pathname.includes('/tieng/');
+  const tieng = new URL(r.url).pathname.endsWith('.mp3');
   const cungNha = new URL(r.url).origin === location.origin;
   e.respondWith((async () => {
     const kho = await caches.open(KHO);

@@ -174,9 +174,10 @@ async function gocBoMe() {
       kq?.diem !== undefined ? el('p', {}, `Điểm đọc: ${kq.diem} trên 10.${kq.yeu?.length ? ' Cần luyện: ' + kq.yeu.join('; ') + '.' : ''}`) : null,
       kq && kq.kho.length ? el('ul', {}, ...kq.kho.map(k => el('li', {}, k))) : null));
   }
-  const loi = await loiGiong(), p0 = el('p', {}, loi || 'Máy có giọng đọc tiếng Việt. Không nghe thấy thì tăng âm lượng nhạc (Media) và tắt chế độ im lặng.');
+  const loi = await loiGiong(), p0 = el('p', {}, loi || 'App có sẵn giọng đọc. Không nghe thấy thì tăng âm lượng nhạc (Media) và tắt chế độ im lặng.');
   khoi.append(el('section', { class: 'bome' }, el('h2', {}, 'Giọng đọc'), p0,
-    el('button', { class: 'nut', onclick: () => noi(CAU.chao, 'Hello!') }, 'Nghe thử')));
+    el('button', { class: 'nut', onclick: () => noi(CAU.chao, 'Hello!') }, 'Nghe thử'),
+    el('p', { class: 'trong' }, 'Giọng tiếng Việt: Piper, bộ tiếng nói VAIS-1000 (CC BY 4.0), đã chỉnh tốc độ và âm lượng.')));
   const nutMic = el('button', { class: 'nut', onclick: () => { nho.ghi({ tatMic: !nho.doc().tatMic }); ghiMic(); } });
   const ghiMic = () => { nutMic.textContent = nho.doc().tatMic ? 'Bật nghe con đọc' : 'Tắt nghe con đọc'; };
   ghiMic();
