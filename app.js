@@ -4,7 +4,7 @@ const HOM_NAY = () => { const d = new Date(); return [d.getFullYear(), d.getMont
 const TEM = ['🦄','🚀','🌈','🐬','🦋','🍓','🎈','🐼','🌻','🦖','⛵','🐳','🎠','🍦','🦁','⭐'];
 const KHEN = ['Giỏi quá!', 'Đúng rồi!', 'Tuyệt vời!', 'Con làm hay lắm!'];
 // Câu cố định của app; cong-cu/thu-tieng.mjs đọc mảng này để thu giọng
-const CAU = { thu: 'Con thử lại nhé!', chao: 'Chào con! Hôm nay mình cùng học nhé.', qua: 'Con học xong rồi! Đây là quà của con.', on: 'Con ôn bài giỏi lắm!', noiTo: 'Con nói to lên nhé!', coGang: 'Con cố gắng lắm rồi! Mình học tiếp nhé.' };
+const CAU = { thu: 'Chưa đúng rồi. Con thử lại nhé!', chao: 'Chào con! Hôm nay mình cùng học nhé.', qua: 'Con học xong rồi! Đây là quà của con.', on: 'Con ôn bài giỏi lắm!', noiTo: 'Con nói to lên nhé!', coGang: 'Con cố gắng lắm rồi! Mình học tiếp nhé.', tiep: 'Mình học tiếp nhé!' };
 const MON = { viet: ['Tiếng Việt', '📚'], anh: ['Tiếng Anh', '🔤'] };
 const monCua = ma => /^ta-|-anh$/.test(ma) ? 'anh' : 'viet';
 
@@ -188,6 +188,7 @@ async function gocBoMe() {
 /* ---------- Chạy một bài ---------- */
 let veTruoc = trangDau; // nút ✕ trong bài: quay về trang đã mở bài
 let diemDoc = []; // điểm các câu bé đọc trong bài đang học
+let saoBai = 0; // tổng sao của bài đang học
 let phien = 0; // đổi số là các việc đang chờ của bài cũ tự dừng
 async function moBai(ngay, ve = trangDau) {
   const p = ++phien;
@@ -197,7 +198,7 @@ async function moBai(ngay, ve = trangDau) {
   if (p !== phien) return;
   for (const c of b.bai) { taiTieng('vi', c.doc || c.loi); if (c.en) taiTieng('en', c.en); }
   KHEN.concat(CAU.thu).forEach(k => taiTieng('vi', k));
-  const kho = []; diemDoc = [];
+  const kho = []; diemDoc = []; saoBai = 0;
   for (let i = 0; i < b.bai.length; i++) {
     const saiLan = await motCau(b.bai[i], i, b.bai.length, p);
     if (p !== phien) return;
@@ -211,7 +212,11 @@ function motCau(c, i, tong, p) {
     let sai = 0, daXong = false;
     const con = ga(72);
     const san = el('div', { class: 'san' });
-    const nutLoa = el('button', { class: 'loa', 'aria-label': 'Nghe lại', onclick: () => { if (!daXong) (san.ngheLai || docDe)(); } });
+    const chuDe = el('p', { hidden: true }, c.loi);
+    const bao = el('div', { class: 'bao', role: 'status' });
+    let tatBao;
+    const hienBao = (loai, hinh, chu) => { clearTimeout(tatBao); bao.className = 'bao hien ' + loai; bao.replaceChildren(el('span', { class: 'hinh' }, hinh), el('b', {}, chu)); };
+    const nutLoa = el('button', { class: 'loa', 'aria-label': 'Nghe lại: ' + c.loi, onclick: () => { if (!daXong) (san.ngheLai || docDe)(); } });
     nutLoa.innerHTML = '<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="#fff"/><path d="M16.5 9a4.5 4.5 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg>';
     app.replaceChildren(
       el('div', { class: 'thanh' },
@@ -219,18 +224,24 @@ function motCau(c, i, tong, p) {
         el('div', { class: 'hat', role: 'img', 'aria-label': `Câu ${i + 1} trên ${tong}` },
           ...Array.from({ length: tong }, (_, k) => el('i', { class: k < i ? 'xong' : k === i ? 'nay' : '' }))),
         con),
-      el('div', { class: 'de' }, nutLoa, el('p', {}, c.loi)),
-      san);
+      el('div', { class: 'de' }, nutLoa, chuDe),
+      san, bao);
+    loiGiong().then(l => { chuDe.hidden = !l; }); // chỉ hiện chữ khi máy không đọc được
     scrollTo(0, 0);
     const docDe = () => noi(c.doc || c.loi, c.en);
     if (c.kieu !== 'doctheo') docDe();
-    const dung = async khen => {
+    // sao: 1–3; 0 là chưa đạt nhưng cho qua. Mặc định tính theo số lần sai
+    const dung = async (khen, sao = Math.max(1, 3 - sai)) => {
       if (daXong || p !== phien) return;
-      daXong = true; ting(true); con.classList.add('nhay');
-      await Promise.all([noi(typeof khen === 'string' ? khen : KHEN[Math.floor(Math.random() * KHEN.length)]), cho(1000)]);
+      daXong = true; saoBai += sao; if (sao) ting(true); con.classList.add('nhay');
+      const cau = typeof khen === 'string' ? khen : KHEN[Math.floor(Math.random() * KHEN.length)];
+      hienBao(sao ? 'dung' : 'gang', sao ? '⭐'.repeat(sao) : '💪', sao ? cau : 'Con cố gắng lắm rồi!');
+      await Promise.all([noi(cau), cho(1600)]);
       if (p === phien) xongCau(sai);
     };
-    const saiRoi = () => { if (daXong) return sai; sai++; ting(false); noi(CAU.thu); return sai; };
+    const baoSai = () => { ting(false); hienBao('sai', '🔄', 'Con thử lại nhé!'); tatBao = setTimeout(() => { bao.className = 'bao'; }, 1800); };
+    san.baoSai = baoSai;
+    const saiRoi = () => { if (daXong) return sai; sai++; baoSai(); noi(CAU.thu); return sai; };
     KIEU[c.kieu](c, san, dung, saiRoi, () => daXong, docDe);
   });
 }
@@ -249,7 +260,7 @@ const KIEU = {
     mic.innerHTML = '<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg>';
     mic.append(chuMic);
     const sao = el('div', { class: 'sao', role: 'status' });
-    const qua = el('button', { class: 'phu', onclick: () => { thoiNghe(); dangNghe = false; dung(); } }, 'Bỏ qua câu này');
+    const qua = el('button', { class: 'phu', onclick: () => { thoiNghe(); dangNghe = false; dung(CAU.tiep, 0); } }, 'Bỏ qua câu này');
     san.append(el('div', { class: 'lon' }, c.hinh ? el('div', { class: 'hinh' }, c.hinh) : null, el('div', { class: 'chu' }, c.chu)), sao, mic, qua);
     let dangNghe = false, lan = 0, im = 0, caoNhat = 0;
     san.ngheLai = () => mic.isConnected ? luot(true) : docDe();
@@ -273,8 +284,8 @@ const KIEU = {
       const d = chamDiem(mau, kq.cau, ma);
       lan++; caoNhat = Math.max(caoNhat, d);
       sao.replaceChildren(el('span', { class: 'hinh' }, '⭐'.repeat(soSao(d))), el('b', {}, d >= 5 ? `${d} điểm` : 'Con cố lên!')); // điểm thấp chỉ ghi ở Góc bố mẹ
-      if (d >= 5 || lan >= 3) { diemDoc.push({ mau, d: caoNhat, nghe: kq.cau[0] }); if (caoNhat < 5) return dung(CAU.coGang); return dung(); }
-      chuMic.textContent = 'Con nghe lại nhé'; ting(false);
+      if (d >= 5 || lan >= 3) { diemDoc.push({ mau, d: caoNhat, nghe: kq.cau[0] }); return caoNhat < 5 ? dung(CAU.coGang, 0) : dung(null, soSao(caoNhat)); }
+      chuMic.textContent = 'Con nghe lại nhé'; san.baoSai?.();
       await noi(CAU.thu); if (con()) luot(true);
     };
     if (khongNghe) { docDe(); boMic(NhanGiong ? 'Con đọc to cho bố mẹ nghe nhé.' : 'Máy này chưa nghe được con đọc. Bố mẹ mở app bằng Chrome nhé.'); } else luot(true);
@@ -393,7 +404,8 @@ function ketThuc(ngay, kho) {
   const sau = /^\d/.test(ngay) ? null : keTiep(monCua(ngay));
   const loi = lanDau ? CAU.qua : CAU.on;
   app.replaceChildren(el('div', { class: 'het' }, el('div', { class: 'qua' }, lanDau ? qua : '👏'), el('h1', {}, loi),
-    tb === undefined ? '' : el('p', { class: 'diem' }, el('span', { class: 'hinh' }, '⭐'.repeat(soSao(tb))), `Con đọc được ${tb} điểm`),
+    el('p', { class: 'diem' }, el('span', { class: 'hinh' }, '⭐'), `Con được ${saoBai} sao`),
+    tb === undefined ? '' : el('p', { class: 'trong' }, `Điểm đọc: ${tb} trên 10`),
     sau ? el('button', { class: 'nut', onclick: () => moBai(sau.ngay, veTruoc) }, 'Bài tiếp theo') : '',
     el('button', { class: sau ? 'nut nhe' : 'nut', onclick: trangDau }, 'Về trang đầu')));
   noi(loi);

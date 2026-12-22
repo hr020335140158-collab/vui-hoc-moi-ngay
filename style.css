@@ -56,6 +56,14 @@ h1{font-size:30px;font-weight:800;line-height:1.25;text-wrap:balance}
 .hat i.xong{background:var(--la)} .hat i.nay{background:var(--nang)}
 .de{display:flex;align-items:center;gap:14px;margin:20px 0}
 .de p{font-size:24px;font-weight:800;line-height:1.35;text-wrap:balance}
+.bao{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translate(-50%,160%);pointer-events:none;z-index:9;width:min(92vw,460px);
+  border-radius:28px;padding:14px 20px;text-align:center;color:#fff;font-size:26px;font-weight:800;transition:transform .25s ease-out;visibility:hidden}
+.bao.hien{transform:translate(-50%,0);visibility:visible}
+.bao .hinh{display:block;font-size:58px;line-height:1.15}
+.bao.dung{background:var(--la-dam)} .bao.sai{background:#B83C1A} .bao.gang{background:var(--muc)}
+.bao.dung .hinh{animation:hien .6s cubic-bezier(.2,1.5,.5,1)}
+.de:has(p[hidden]){justify-content:center}
+.de:has(p[hidden]) .loa{width:78px;height:78px}
 .loa{width:76px;height:76px;border-radius:50%;background:var(--cam);flex:none;display:grid;place-items:center;box-shadow:0 5px 0 #AD3516}
 .loa:active{transform:translateY(4px);box-shadow:0 1px 0 #AD3516}
 .san{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px;padding-bottom:8px}
