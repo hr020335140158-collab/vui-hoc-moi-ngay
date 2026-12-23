@@ -29,3 +29,4 @@ self.addEventListener('fetch', e => {
     }
   })());
 });
+importScripts('bao-ban-moi-sw.js');
