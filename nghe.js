@@ -29,6 +29,7 @@ const SO = { vi: ['không', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bả
 const DONG_AM = { b: 'bee', be: 'bee', c: 'see', sea: 'see', son: 'sun', right: 'write', red: 'read', reed: 'read', knows: 'nose', by: 'buy' };
 const boDau = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
 function tach(cau, ma) {
+  if (ma === 'vi') cau = cau.replace(/\+/g, ' cộng ').replace(/(\d)\s*[-−–]\s*(?=\d)/g, '$1 trừ ').replace(/=/g, ' bằng '); // máy nghe hay trả "3+2=5"
   return cau.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(Boolean).map(t => {
     t = SO[ma][t] || t; // máy nghe hay trả số: "10" thay cho "ten"
     if (ma === 'en') return DONG_AM[t] || t;

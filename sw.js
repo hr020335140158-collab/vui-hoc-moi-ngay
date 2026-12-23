@@ -1,6 +1,7 @@
 // Có mạng: luôn lấy bản mới. Mất mạng: dùng bản đã lưu lần trước.
-const KHO = 'vui-hoc-v5';
-const CO_BAN = ['./', 'style.css', 'nghe.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'bai/index.json', 'hoc-bu/index.json', 'tieng/ds.json'];
+const KHO = 'vui-hoc-v7';
+const CO_BAN = ['./', 'style.css', 'nghe.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'bai/index.json', 'hoc-bu/index.json', 'tieng/ds.json',
+  'chuoi/viet.json', 'chuoi/toan.json', 'chuoi/anh.json', 'hinh/soc.svg', 'hinh/tieng-viet.svg', 'hinh/toan.svg', 'hinh/tieng-anh.svg', 'hinh/hom-nay.svg', 'hinh/qua.svg', 'hinh/cha-me.svg', 'hinh/kiem-tra.svg', 'hinh/kiem-tra-thang.svg', 'hinh/tron.svg', 'hinh/vuong.svg', 'hinh/tam-giac.svg', 'hinh/chu-nhat.svg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(KHO).then(c => c.addAll(CO_BAN)).then(() => self.skipWaiting()));
 });

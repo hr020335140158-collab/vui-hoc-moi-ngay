@@ -2,16 +2,19 @@
  {
   "ngay": "2026-12-22-viet",
   "tieuDe": "Vần oi, ôi, ơi",
-  "hinh": "🐘"
+  "hinh": "🐘",
+  "so": 7
  },
  {
   "ngay": "2026-12-21-viet",
   "tieuDe": "Vần ai",
-  "hinh": "🦌"
+  "hinh": "🦌",
+  "so": 5
  },
  {
   "ngay": "2026-12-21-anh",
   "tieuDe": "Chữ I",
-  "hinh": "🐜"
+  "hinh": "🐜",
+  "so": 8
  }
 ]

@@ -2,116 +2,139 @@
  {
   "ngay": "ta-01",
   "tieuDe": "Chữ B",
-  "hinh": "🐝"
+  "hinh": "🐝",
+  "so": 13
  },
  {
   "ngay": "ta-04",
   "tieuDe": "Chữ S",
-  "hinh": "🦭"
+  "hinh": "🦭",
+  "so": 5
  },
  {
   "ngay": "ta-07",
   "tieuDe": "Thời tiết",
-  "hinh": "☀️"
+  "hinh": "☀️",
+  "so": 13
  },
  {
   "ngay": "ta-08",
   "tieuDe": "Chữ N",
-  "hinh": "🥜"
+  "hinh": "🥜",
+  "so": 5
  },
  {
   "ngay": "ta-10",
   "tieuDe": "Chữ F",
-  "hinh": "🐟"
+  "hinh": "🐟",
+  "so": 5
  },
  {
   "ngay": "ta-11",
   "tieuDe": "Chữ V",
-  "hinh": "🚐"
+  "hinh": "🚐",
+  "so": 9
  },
  {
   "ngay": "ta-12",
   "tieuDe": "Chữ G",
-  "hinh": "🐐"
+  "hinh": "🐐",
+  "so": 10
  },
  {
   "ngay": "ta-13",
   "tieuDe": "Chữ L",
-  "hinh": "🦁"
+  "hinh": "🦁",
+  "so": 13
  },
  {
   "ngay": "ta-14",
   "tieuDe": "Chữ A",
-  "hinh": "🍎"
+  "hinh": "🍎",
+  "so": 11
  },
  {
   "ngay": "ta-15",
   "tieuDe": "Chữ E",
-  "hinh": "🥚"
+  "hinh": "🥚",
+  "so": 9
  },
  {
   "ngay": "tv-01",
   "tieuDe": "Chữ i",
-  "hinh": "✏️"
+  "hinh": "✏️",
+  "so": 6
  },
  {
   "ngay": "tv-02",
   "tieuDe": "Chữ t",
-  "hinh": "🔤"
+  "hinh": "🔤",
+  "so": 7
  },
  {
   "ngay": "tv-03",
   "tieuDe": "Chữ v",
-  "hinh": "📺"
+  "hinh": "📺",
+  "so": 11
  },
  {
   "ngay": "tv-04",
   "tieuDe": "Chữ tr",
-  "hinh": "🌌"
+  "hinh": "🌌",
+  "so": 8
  },
  {
   "ngay": "tv-05",
   "tieuDe": "Chữ s",
-  "hinh": "🦁"
+  "hinh": "🦁",
+  "so": 10
  },
  {
   "ngay": "tv-06",
   "tieuDe": "Chữ o, ô, ơ",
-  "hinh": "🐚"
+  "hinh": "🐚",
+  "so": 12
  },
  {
   "ngay": "tv-07",
   "tieuDe": "Chữ c",
-  "hinh": "🍠"
+  "hinh": "🍠",
+  "so": 11
  },
  {
   "ngay": "tv-08",
   "tieuDe": "Chữ x",
-  "hinh": "🎟️"
+  "hinh": "🎟️",
+  "so": 12
  },
  {
   "ngay": "tv-09",
   "tieuDe": "Chữ e, ê",
-  "hinh": "🚗"
+  "hinh": "🚗",
+  "so": 10
  },
  {
   "ngay": "tv-10",
   "tieuDe": "Chữ a, ă, â",
-  "hinh": "🚤"
+  "hinh": "🚤",
+  "so": 11
  },
  {
   "ngay": "tv-20",
   "tieuDe": "Chữ nh",
-  "hinh": "🍇"
+  "hinh": "🍇",
+  "so": 12
  },
  {
   "ngay": "tv-21",
   "tieuDe": "Chữ ch",
-  "hinh": "🐩"
+  "hinh": "🐩",
+  "so": 14
  },
  {
   "ngay": "tv-22",
   "tieuDe": "Chữ ph",
-  "hinh": "🍜"
+  "hinh": "🍜",
+  "so": 12
  }
 ]

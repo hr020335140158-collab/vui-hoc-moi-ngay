@@ -3,7 +3,6 @@
   "tieuDe": "Vần ai",
   "hinh": "🦌",
   "nguon": "zalo",
-  "tomTat": "Tiếng Việt: luyện đọc vần ai. Cô nhờ quay video con đọc và gửi lên Padlet của lớp.",
   "bai": [
     {"kieu": "doctheo", "loi": "Đây là cái tai. Con đọc theo nhé: ai, tai", "hinh": "👂", "chu": "ai · tai"},
     {"kieu": "chon", "loi": "Đây là con nai. Con chọn vần còn thiếu", "hinh": "🦌", "chu": "n…", "the": ["ai", "ia", "ua"], "dung": 0},

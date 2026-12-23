@@ -3,7 +3,6 @@
   "tieuDe": "Vần oi, ôi, ơi",
   "hinh": "🐘",
   "nguon": "zalo",
-  "tomTat": "Tiếng Việt: luyện đọc vần oi, ôi, ơi. Cô nhờ bố mẹ quay video con đọc bài và gửi lên Padlet của lớp.",
   "bai": [
     {"kieu": "doctheo", "loi": "Con đọc theo nhé: oi, ôi, ơi", "chu": "oi · ôi · ơi"},
     {"kieu": "chon", "loi": "Con vật nào có vần oi?", "the": [{"hinh": "🐘", "chu": "voi"}, {"hinh": "🐶", "chu": "chó"}, {"hinh": "🐓", "chu": "gà"}], "dung": 0},
