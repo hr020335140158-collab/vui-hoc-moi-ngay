@@ -1,0 +1,19 @@
+{
+  "ngay": "2026-12-25-anh",
+  "tieuDe": "Christmas",
+  "hinh": "🎄",
+  "nguon": "zalo",
+  "bai": [
+    {"kieu":"doctheo","loi":"Listen and say.","hinh":"🎄","chu":"Christmas tree","en":"Christmas tree","am":"/ˈkrɪsməs tri/","viet":"cây thông Noel"},
+    {"kieu":"doctheo","loi":"Listen and say.","hinh":"🎅","chu":"Santa Claus","en":"Santa Claus","am":"/ˈsæntə klɔz/","viet":"ông già Noel"},
+    {"kieu":"chon","loi":"Listen and choose the picture.","en":"Santa Claus","the":[{"hinh":"🎄","chu":"Christmas tree","am":"/ˈkrɪsməs tri/","viet":"cây thông Noel"},{"hinh":"🎅","chu":"Santa Claus","am":"/ˈsæntə klɔz/","viet":"ông già Noel"}],"dung":1},
+    {"kieu":"doctheo","loi":"Listen and say.","hinh":"⛄","chu":"snowman","en":"snowman","am":"/ˈsnoʊˌmæn/","viet":"người tuyết"},
+    {"kieu":"doctheo","loi":"Listen and say.","hinh":"🧝","chu":"elf","en":"elf","am":"/ɛlf/","viet":"chú lùn Giáng sinh"},
+    {"kieu":"chon","loi":"Listen and choose the picture.","en":"snowman","the":[{"hinh":"🧝","chu":"elf","am":"/ɛlf/","viet":"chú lùn Giáng sinh"},{"hinh":"🎅","chu":"Santa Claus","am":"/ˈsæntə klɔz/","viet":"ông già Noel"},{"hinh":"⛄","chu":"snowman","am":"/ˈsnoʊˌmæn/","viet":"người tuyết"}],"dung":2},
+    {"kieu":"doctheo","loi":"Listen and say.","hinh":"🍪","chu":"cookie","en":"cookie","am":"/ˈkʊki/","viet":"bánh quy"},
+    {"kieu":"doctheo","loi":"Listen and say.","chu":"gingerbread","en":"gingerbread","am":"/ˈdʒɪndʒərˌbrɛd/","viet":"bánh gừng"},
+    {"kieu":"chon","loi":"Listen and choose the picture.","en":"elf","the":[{"hinh":"🧝","chu":"elf","am":"/ɛlf/","viet":"chú lùn Giáng sinh"},{"hinh":"🍪","chu":"cookie","am":"/ˈkʊki/","viet":"bánh quy"},{"hinh":"🎄","chu":"Christmas tree","am":"/ˈkrɪsməs tri/","viet":"cây thông Noel"}],"dung":0},
+    {"kieu":"chon","loi":"Listen and choose the picture.","en":"cookie","the":[{"hinh":"⛄","chu":"snowman","am":"/ˈsnoʊˌmæn/","viet":"người tuyết"},{"hinh":"🍪","chu":"cookie","am":"/ˈkʊki/","viet":"bánh quy"},{"hinh":"🧝","chu":"elf","am":"/ɛlf/","viet":"chú lùn Giáng sinh"}],"dung":1},
+    {"kieu":"chon","loi":"Listen and choose the picture.","en":"Christmas tree","the":[{"hinh":"🎅","chu":"Santa Claus","am":"/ˈsæntə klɔz/","viet":"ông già Noel"},{"hinh":"⛄","chu":"snowman","am":"/ˈsnoʊˌmæn/","viet":"người tuyết"},{"hinh":"🎄","chu":"Christmas tree","am":"/ˈkrɪsməs tri/","viet":"cây thông Noel"}],"dung":2}
+  ]
+}

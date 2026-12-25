@@ -1,0 +1,17 @@
+{
+  "ngay": "2026-12-23-viet",
+  "tieuDe": "Vần ui, ưi",
+  "hinh": "⛰️",
+  "nguon": "zalo",
+  "bai": [
+    {"kieu": "doctheo", "loi": "Con đọc theo nhé: ui, ưi", "chu": "ui · ưi", "noi": "ui ưi"},
+    {"kieu": "doctheo", "loi": "Đây là ngọn núi. Con đọc theo nhé: ui, núi", "hinh": "⛰️", "chu": "ui · núi"},
+    {"kieu": "chon", "loi": "Hình nào có vần ui?", "the": [{"hinh": "🐘", "chu": "voi"}, {"hinh": "👃", "chu": "mũi"}, {"hinh": "👂", "chu": "tai"}], "dung": 1},
+    {"kieu": "chon", "loi": "Đây là cái túi. Con chọn vần còn thiếu", "hinh": "👜", "chu": "t…", "the": ["ưi", "oi", "ui"], "dung": 2},
+    {"kieu": "ghep", "loi": "Con ghép hình với chữ đúng nhé", "cap": [["⛰️", "núi"], ["👜", "túi"], ["👃", "mũi"]]},
+    {"kieu": "doctheo", "loi": "Con đọc theo nhé: ưi, gửi", "hinh": "✉️", "chu": "ưi · gửi"},
+    {"kieu": "chon", "loi": "Con nghe rồi chọn đúng chữ nhé: gửi", "the": ["gửi", "núi", "vui"], "dung": 0},
+    {"kieu": "doctheo", "loi": "Con đọc theo nhé: Bé gửi thư", "hinh": "✉️", "chu": "Bé gửi thư"},
+    {"kieu": "xep", "loi": "Con xếp thành câu nhé: Bé gửi thư", "thuTu": ["Bé", "gửi", "thư"]}
+  ]
+}
