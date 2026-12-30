@@ -1,0 +1,17 @@
+{
+  "ngay": "2026-12-29-viet",
+  "tieuDe": "Vần uôi, ươi",
+  "hinh": "🍌",
+  "nguon": "zalo",
+  "bai": [
+    {"kieu": "doctheo", "loi": "Con đọc theo nhé: uôi, ươi", "chu": "uôi · ươi", "noi": "uôi ươi"},
+    {"kieu": "doctheo", "loi": "Đây là quả chuối. Con đọc theo nhé: uôi, chuối", "hinh": "🍌", "chu": "uôi · chuối"},
+    {"kieu": "chon", "loi": "Hình nào có vần uôi?", "the": [{"hinh": "🐘", "chu": "voi"}, {"hinh": "🦟", "chu": "muỗi"}, {"hinh": "👃", "chu": "mũi"}], "dung": 1},
+    {"kieu": "doctheo", "loi": "Bạn đang cười. Con đọc theo nhé: ươi, cười", "hinh": "😄", "chu": "ươi · cười"},
+    {"kieu": "chon", "loi": "Đây là số mười. Con chọn vần còn thiếu", "hinh": "🔟", "chu": "m…", "the": ["uôi", "ưi", "ươi"], "dung": 2},
+    {"kieu": "ghep", "loi": "Con ghép hình với chữ đúng nhé", "cap": [["🍌", "chuối"], ["😄", "cười"], ["🦟", "muỗi"]]},
+    {"kieu": "chon", "loi": "Con nghe rồi chọn đúng chữ nhé: bưởi", "the": ["bưởi", "muối", "cười"], "dung": 0},
+    {"kieu": "doctheo", "loi": "Con đọc theo nhé: Khỉ có chuối", "hinh": "🐒", "chu": "Khỉ có chuối"},
+    {"kieu": "xep", "loi": "Con xếp thành câu nhé: Khỉ có chuối", "thuTu": ["Khỉ", "có", "chuối"]}
+  ]
+}
